@@ -1,0 +1,11 @@
+BEEHIVE — REVISI 12 SLIDE
+
+1. Ekstrak ZIP ke sebuah folder.
+2. Buka folder di VS Code.
+3. Buka index.html menggunakan Live Server (direkomendasikan untuk pratinjau PDF).
+4. Navigasi dengan tombol panah; buka slide Galeri Laporan (slide 9).
+5. Klik salah satu kartu untuk membuka pop-up PDF. Tutup dengan X atau Escape.
+
+File PDF sudah disertakan di folder laporan.
+
+UPDATE: Slide 12 Uji Coba Guru (QR di assets/qr-uji-coba-guru.png), Penutup pindah ke slide 13.

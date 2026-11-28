@@ -1,0 +1,5724 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap');:root{--navy:#2c368b;--navy-dark:#18235e;--green:#01a54d;--gold:#f1b12d;--cream:#f9faf7;--ink:#1c2740}*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:#edf0f7}button{font:inherit}.app{min-height:100dvh;display:flex;flex-direction:column}.top{height:68px;padding:0 clamp(22px,4vw,72px);display:flex;align-items:center;justify-content:space-between;background:#fff;gap:12px;z-index:4}.brand,.ending-brand{font-family:Outfit,sans-serif;font-weight:900;letter-spacing:.06em;color:var(--navy);font-size:21px}.hex{color:var(--gold);font-size:28px;margin-right:5px}.eyebrow{font-size:10px;letter-spacing:.18em;font-weight:800;color:#7982a2;text-align:center}.counter{font-family:Outfit;font-size:18px;font-weight:800;white-space:nowrap}.muted{color:#9ba2b8}#deck{position:relative;flex:1;min-height:650px;overflow:hidden}.slide{display:none;position:relative;min-height:calc(100dvh - 135px);padding:clamp(34px,5vw,78px) clamp(28px,7vw,118px);background:var(--cream);overflow:hidden;flex-direction:column;justify-content:center;animation:rise .45s ease}.slide.active{display:flex}@keyframes rise{from{opacity:.3;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.slide:nth-child(3n){background:#fff}.slide:nth-child(4n){background:#f3f6fb}.section-tag,.kicker{display:inline-block;color:var(--green);font-size:12px;font-weight:800;letter-spacing:.15em;margin-bottom:20px}.slide h2{font-family:Outfit,sans-serif;font-size:clamp(36px,4.5vw,69px);line-height:1.06;letter-spacing:-.035em;max-width:1060px;margin:0 0 22px;font-weight:800}.green{color:#078348}.gold{color:#d99a15}.lead{font-size:clamp(16px,1.55vw,22px);line-height:1.6;max-width:890px;color:#566079;margin:0 0 35px}.body-copy{font-size:17px;line-height:1.75;color:#5e6880}.feature-grid{display:grid;gap:18px}.feature-grid.three{grid-template-columns:repeat(3,1fr)}.feature-grid.four{grid-template-columns:repeat(4,1fr)}.feature,.service-grid article{background:#fff;border:1px solid #e2e6f0;border-radius:22px;padding:26px;box-shadow:0 12px 35px #1c27400a}.feature h3,.service-grid h3,.step h3,.levels h3,.benefits h3,.timeline h3{font:800 23px/1.18 Outfit;margin:12px 0 10px}.feature p,.service-grid p,.step p,.levels p,.benefits p,.timeline p{color:#626d83;font-size:15px;line-height:1.55;margin:0}.ico{width:56px;height:56px;border-radius:16px;background:#eaf5ed;color:var(--green);display:grid;place-items:center;font-size:30px;font-weight:800}.feature:nth-child(2) .ico{background:#fff3d8;color:#c38b16}.feature:nth-child(3) .ico{background:#e9ecff;color:var(--navy)}.pill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pill-grid>div{background:white;padding:24px;border-radius:20px;box-shadow:0 10px 30px #202f5209;font-size:22px}.pill-grid b,.pill-grid small{display:block}.pill-grid b{font:700 20px Outfit;margin:10px 0 4px}.pill-grid small{font-size:13px;color:#69738a}.note{margin-top:24px;border-left:4px solid var(--gold);background:#fff9e9;padding:13px 18px;font-size:13px;color:#68634f;line-height:1.55;max-width:1000px}.journey{display:flex;align-items:stretch;gap:12px}.step{flex:1;border-radius:23px;background:#fff;padding:30px;border:1px solid #e5e8ef}.step span{font:900 38px Outfit;color:var(--green)}.step:nth-of-type(3) span{color:var(--navy)}.step:nth-of-type(5) span{color:#d99a15}.arr{align-self:center;color:var(--gold);font-size:34px;font-weight:800}.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.big{padding:38px;min-height:235px}.mini{color:var(--navy);font-weight:800;letter-spacing:.12em;font-size:12px}.green-card{background:#e8f7ed}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service-grid article{padding:22px;min-height:150px}.service-grid article span,.benefits span{font:900 24px Outfit;color:var(--green)}.service-grid h3{font-size:19px;margin:8px 0}.service-grid p{font-size:13px}.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.levels>div{background:#fff;border-radius:20px;padding:26px;border-top:6px solid var(--navy)}.levels>div:nth-child(2){border-color:var(--green)}.levels>div:nth-child(3){border-color:var(--gold)}.levels>div:nth-child(4){border-color:#7d83cb}.levels b{font:900 37px Outfit;color:var(--navy)}.levels h3{font-size:19px}.check{list-style:none;padding:0;margin:10px 0}.check li{padding:11px 0 11px 32px;position:relative;font-weight:600}.check li:before{content:'✓';position:absolute;left:0;color:var(--green);font-weight:900}.mock{background:white;border-radius:18px;border:10px solid #243171;padding:20px;box-shadow:0 28px 55px #14235427;transform:rotate(1deg)}.mock-head{display:flex;justify-content:space-between;border-bottom:1px solid #e5e9f1;padding-bottom:15px;color:var(--navy)}.mock-head span{color:#7c879e;font-size:12px}.mock-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.mock-stats div{background:#f0f3f9;padding:14px;border-radius:10px}.mock-stats strong,.mock-stats small{display:block}.mock-stats strong{font:800 26px Outfit}.mock-stats small{color:#7b879d;font-size:11px}.mock-bar{height:14px;background:#e7ecf4;border-radius:9px;overflow:hidden}.mock-bar i{display:block;width:72%;height:100%;background:var(--green)}.mock-lines{margin:17px 0}.mock-lines span{display:block;height:9px;background:#edf0f7;margin:10px 0;border-radius:8px}.mock-lines span:nth-child(2){width:85%}.mock-lines span:nth-child(3){width:65%}.mock-caption{font-size:11px;color:#8791a5}.case{background:var(--navy);border-radius:26px;padding:50px;color:#fff;min-height:300px}.case-num{font:900 120px/1 Outfit;color:var(--gold)}.case h3{font:800 30px Outfit;margin:5px 0}.case p{line-height:1.6;max-width:330px}.case-foot{margin-top:25px;padding-top:16px;border-top:1px solid #ffffff55;font-weight:700}.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.timeline>div{padding:24px 18px;background:#fff;border-radius:18px;border-bottom:5px solid var(--green)}.timeline>div:nth-child(even){border-color:var(--gold)}.timeline b{font:900 32px Outfit;color:var(--navy)}.timeline h3{font-size:18px}.timeline p{font-size:13px}.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.benefits>div{padding:30px 22px;border-radius:20px;background:#fff;min-height:235px}.benefits>div:nth-child(even){background:#eaf5ed}.cycle{display:flex;align-items:center;gap:13px}.cycle div{flex:1;background:var(--navy);color:#fff;border-radius:18px;padding:30px 12px;text-align:center;font:800 18px Outfit}.cycle div:nth-of-type(even){background:var(--green)}.cycle span{font-size:28px;color:var(--gold)}.cover,.ending{background:linear-gradient(125deg,#192365,#2c368b 65%,#3949a1);color:#fff}.cover{flex-direction:row;align-items:center;justify-content:space-between;gap:20px}.cover-copy{position:relative;z-index:2;max-width:780px}.cover h1{font:900 clamp(48px,6vw,92px)/1.02 Outfit;letter-spacing:-.055em;margin:12px 0 24px}.cover h1 em,.ending h2 em{font-style:normal;color:var(--gold)}.cover p{font-size:clamp(18px,1.7vw,24px);line-height:1.5;max-width:680px;color:#e3e9ff}.kicker{color:var(--gold)}.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:35px}.chips span{border:1px solid #ffffff55;padding:10px 14px;border-radius:30px;font-size:12px;color:#fff}.hero-graphic{position:relative;width:360px;height:360px;flex:none}.orbit{position:absolute;inset:20px;border:2px dashed #ffffff45;border-radius:50%}.orbit-two{inset:60px;border-style:solid;border-color:#ffffff26}.hero-core{position:absolute;inset:110px;background:var(--gold);border-radius:50%;color:var(--navy);display:flex;align-items:center;justify-content:center;flex-direction:column;font-size:60px;font-weight:900;box-shadow:0 0 90px #f1b12d66}.hero-core small{font:900 13px/1.15 Outfit;text-align:center}.satellite{position:absolute;background:#fff;color:var(--navy);padding:12px 16px;border-radius:18px;font:800 12px Outfit;box-shadow:0 12px 30px #0002}.s1{top:10px;left:110px}.s2{bottom:38px;left:0}.s3{right:0;top:150px}.glow{position:absolute;width:480px;height:480px;border-radius:50%;filter:blur(70px);opacity:.2}.glow-a{background:#00d06d;right:-160px;top:-200px}.glow-b{background:#f1b12d;left:-300px;bottom:-300px}.ending{text-align:center;align-items:center}.ending-content{position:relative;max-width:1050px}.ending h2{font-size:clamp(40px,5vw,74px);max-width:none}.ending p{font-size:20px;line-height:1.6;color:#e0e5ff;max-width:760px;margin:28px auto 40px}.ending-brand{color:#fff;font-size:27px}.bottom{height:67px;background:#fff;z-index:3}.progress{height:5px;background:#e9ecf4}.progress div{height:100%;background:linear-gradient(90deg,var(--green),var(--gold));transition:width .3s}.footer-inner{display:flex;align-items:center;justify-content:space-between;height:62px;padding:0 clamp(22px,4vw,72px);color:#66718a;font-size:12px;font-weight:700}.controls{display:flex;align-items:center;gap:12px}.controls button{background:var(--navy);border:0;color:white;border-radius:11px;width:38px;height:35px;cursor:pointer;font-size:18px}.controls button:disabled{opacity:.3;cursor:default}.controls span{font-size:11px;font-weight:500}@media(max-width:1000px){.hero-graphic{display:none}.slide{min-height:calc(100dvh - 135px)}.service-grid{grid-template-columns:repeat(3,1fr)}.feature-grid.four,.levels,.benefits{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:repeat(3,1fr)}.pill-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.top{height:60px}.eyebrow{display:none}#deck{min-height:0}.slide{min-height:calc(100dvh - 127px);padding:30px 20px;justify-content:flex-start}.slide h2{font-size:36px}.cover{justify-content:center}.cover h1{font-size:49px}.lead{font-size:16px}.feature-grid.three,.feature-grid.four,.service-grid,.levels,.benefits,.split,.pill-grid,.timeline{grid-template-columns:1fr}.journey,.cycle{flex-direction:column}.journey .step,.cycle div{width:100%}.arr{transform:rotate(90deg)}.service-grid article{min-height:0}.feature{padding:20px}.controls span{display:none}.bottom{height:67px}.hero-graphic{display:none}}
+
+
+
+/* REVISI 2 — Ukuran tampilan lebih proporsional */
+
+@media (min-width: 1001px) {
+
+
+
+  .slide {
+
+    padding: 28px clamp(28px, 5.5vw, 90px);
+
+  }
+
+
+
+  .slide h2 {
+
+    font-size: clamp(32px, 3.7vw, 56px);
+
+    margin-bottom: 16px;
+
+  }
+
+
+
+  .section-tag,
+
+  .kicker {
+
+    margin-bottom: 14px;
+
+  }
+
+
+
+  .lead {
+
+    font-size: clamp(15px, 1.3vw, 19px);
+
+    margin-bottom: 24px;
+
+  }
+
+
+
+  .body-copy {
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+  }
+
+
+
+  .feature,
+
+  .service-grid article {
+
+    padding: 20px;
+
+  }
+
+
+
+  .feature h3,
+
+  .step h3,
+
+  .benefits h3 {
+
+    font-size: 20px;
+
+  }
+
+
+
+  .feature-grid,
+
+  .timeline,
+
+  .benefits,
+
+  .levels {
+
+    gap: 12px;
+
+  }
+
+
+
+  .step,
+
+  .levels > div {
+
+    padding: 22px;
+
+  }
+
+
+
+  .benefits > div {
+
+    padding: 24px 20px;
+
+    min-height: 200px;
+
+  }
+
+
+
+  .cover h1 {
+
+    font-size: clamp(44px, 5vw, 76px);
+
+  }
+
+
+
+  .cover p {
+
+    font-size: clamp(16px, 1.5vw, 21px);
+
+  }
+
+
+
+  .hero-graphic {
+
+    transform: scale(0.88);
+
+  }
+
+
+
+  .case {
+
+    padding: 36px;
+
+    min-height: 260px;
+
+  }
+
+
+
+  .case-num {
+
+    font-size: 100px;
+
+  }
+
+}
+
+
+
+/* REVISI 3 — Navigasi tetap terlihat di layar */
+
+
+
+/* Tinggi website mengikuti layar browser */
+
+html,
+
+body {
+
+  height: 100%;
+
+}
+
+
+
+.app {
+
+  height: 100dvh;
+
+  min-height: 0;
+
+  overflow: hidden;
+
+}
+
+
+
+/* Area slide menyesuaikan sisa ruang */
+
+#deck {
+
+  flex: 1;
+
+  min-height: 0;
+
+  overflow: hidden;
+
+}
+
+
+
+/* Slide mengikuti tinggi area presentasi */
+
+.slide {
+
+  height: 100%;
+
+  min-height: 0;
+
+  overflow-y: auto;
+
+}
+
+
+
+/* Header dan navigasi tidak terdorong */
+
+.top,
+
+.bottom {
+
+  flex-shrink: 0;
+
+}
+
+
+
+/* =====================================
+
+   REVISI 4 — SLIDE 3 DAN SLIDE 5
+
+   ===================================== */
+
+
+
+@media (min-width: 1001px) {
+
+
+
+  /* SLIDE 3 — Keunikan siswa */
+
+
+
+  .slide[data-label="Keunikan siswa"] {
+
+    justify-content: center;
+
+    padding-top: 20px;
+
+    padding-bottom: 20px;
+
+  }
+
+
+
+  .slide[data-label="Keunikan siswa"] h2 {
+
+    font-size: clamp(30px, 3vw, 46px);
+
+    line-height: 1.12;
+
+    margin-bottom: 12px;
+
+  }
+
+
+
+  .slide[data-label="Keunikan siswa"] .lead {
+
+    font-size: 16px;
+
+    line-height: 1.45;
+
+    margin-bottom: 18px;
+
+  }
+
+
+
+  .slide[data-label="Keunikan siswa"] .feature-grid {
+
+    gap: 12px;
+
+  }
+
+
+
+  .slide[data-label="Keunikan siswa"] .feature {
+
+    padding: 16px 20px;
+
+    border-radius: 18px;
+
+  }
+
+
+
+  .slide[data-label="Keunikan siswa"] .ico {
+
+    width: 42px;
+
+    height: 42px;
+
+    font-size: 23px;
+
+    border-radius: 12px;
+
+  }
+
+
+
+  .slide[data-label="Keunikan siswa"] .feature h3 {
+
+    font-size: 19px;
+
+    margin: 8px 0 5px;
+
+  }
+
+
+
+  .slide[data-label="Keunikan siswa"] .feature p {
+
+    font-size: 13px;
+
+    line-height: 1.4;
+
+  }
+
+
+
+
+
+  /* SLIDE 5 — Tentang Beehive */
+
+
+
+  .slide[data-label="Tentang Beehive"] {
+
+    justify-content: center;
+
+    padding-top: 20px;
+
+    padding-bottom: 20px;
+
+  }
+
+
+
+  .slide[data-label="Tentang Beehive"] h2 {
+
+    font-size: clamp(30px, 3vw, 46px);
+
+    margin-bottom: 12px;
+
+  }
+
+
+
+  .slide[data-label="Tentang Beehive"] .lead {
+
+    font-size: 16px;
+
+    line-height: 1.45;
+
+    margin-bottom: 18px;
+
+  }
+
+
+
+  .slide[data-label="Tentang Beehive"] .split {
+
+    align-items: stretch;
+
+    gap: 20px;
+
+  }
+
+
+
+  .slide[data-label="Tentang Beehive"] .big {
+
+    min-height: 0;
+
+    padding: 24px;
+
+    border-radius: 20px;
+
+  }
+
+
+
+  .slide[data-label="Tentang Beehive"] .big h3 {
+
+    font-size: 22px;
+
+  }
+
+
+
+  .slide[data-label="Tentang Beehive"] .big p {
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+  }
+
+
+
+  .slide[data-label="Tentang Beehive"] .note {
+
+    margin-top: 16px;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE DYNAMIC — EFEK KARTU INTERAKTIF
+
+   ========================================= */
+
+
+
+@media (hover: hover) {
+
+
+
+  .feature,
+
+  .service-grid article,
+
+  .pill-grid > div,
+
+  .step,
+
+  .levels > div,
+
+  .timeline > div,
+
+  .benefits > div,
+
+  .split > div,
+
+  .cycle div {
+
+
+
+    transition:
+
+      transform 0.3s ease,
+
+      box-shadow 0.3s ease,
+
+      border-color 0.3s ease;
+
+
+
+  }
+
+
+
+  .feature:hover,
+
+  .service-grid article:hover,
+
+  .pill-grid > div:hover,
+
+  .step:hover,
+
+  .levels > div:hover,
+
+  .timeline > div:hover,
+
+  .benefits > div:hover,
+
+  .split > div:hover,
+
+  .cycle div:hover {
+
+
+
+    transform: translateY(-6px);
+
+
+
+    box-shadow:
+
+      0 18px 40px rgba(44, 54, 139, 0.14);
+
+
+
+  }
+
+
+
+  .feature:hover,
+
+  .service-grid article:hover,
+
+  .step:hover {
+
+
+
+    border-color: rgba(1, 165, 77, 0.4);
+
+
+
+  }
+
+
+
+}
+
+
+
+/* Animasi halus saat slide muncul */
+
+
+
+@keyframes beehiveReveal {
+
+
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(12px);
+
+  }
+
+
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+
+
+}
+
+
+
+.slide.active .feature,
+
+.slide.active .service-grid article,
+
+.slide.active .step,
+
+.slide.active .levels > div,
+
+.slide.active .benefits > div {
+
+
+
+  animation: beehiveReveal 0.5s ease both;
+
+
+
+}
+
+
+
+/* Menghormati pengaturan pengurangan animasi */
+
+@media (prefers-reduced-motion: reduce) {
+
+
+
+  .feature,
+
+  .service-grid article,
+
+  .pill-grid > div,
+
+  .step,
+
+  .levels > div,
+
+  .timeline > div,
+
+  .benefits > div,
+
+  .split > div,
+
+  .cycle div {
+
+    transition: none;
+
+  }
+
+
+
+  .slide.active .feature,
+
+  .slide.active .service-grid article,
+
+  .slide.active .step,
+
+  .slide.active .levels > div,
+
+  .slide.active .benefits > div {
+
+    animation: none;
+
+  }
+
+
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE DYNAMIC — BACKGROUND V2
+
+   Hanya dekorasi, tidak mengubah struktur
+
+   ========================================= */
+
+
+
+/* Background gradasi */
+
+.slide:not(.cover):not(.ending) {
+
+  background-image:
+
+    radial-gradient(
+
+      circle at 100% 0%,
+
+      rgba(1, 165, 77, 0.18),
+
+      transparent 38%
+
+    ),
+
+    radial-gradient(
+
+      circle at 0% 100%,
+
+      rgba(241, 177, 45, 0.17),
+
+      transparent 38%
+
+    ),
+
+    radial-gradient(
+
+      circle at 90% 85%,
+
+      rgba(44, 54, 139, 0.12),
+
+      transparent 40%
+
+    );
+
+}
+
+
+
+/* Hexagon kanan atas */
+
+.slide:not(.cover):not(.ending)::before {
+
+  content: "⬡";
+
+  position: absolute;
+
+  top: 3%;
+
+  right: 2%;
+
+  font-size: 210px;
+
+  line-height: 1;
+
+  color: rgba(44, 54, 139, 0.14);
+
+  pointer-events: none;
+
+  z-index: 0;
+
+}
+
+
+
+/* Hexagon kiri bawah */
+
+.slide:not(.cover):not(.ending)::after {
+
+  content: "⬡";
+
+  position: absolute;
+
+  bottom: 2%;
+
+  left: 2%;
+
+  font-size: 150px;
+
+  line-height: 1;
+
+  color: rgba(1, 165, 77, 0.15);
+
+  pointer-events: none;
+
+  z-index: 0;
+
+}
+
+
+
+/* Konten berada di atas dekorasi */
+
+.slide:not(.cover):not(.ending) > * {
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE DYNAMIC — BACKGROUND V3
+
+   Tambahan aman, tanpa menghapus CSS lama
+
+   ========================================= */
+
+
+
+/* SLIDE 2 — Navy Geometric */
+
+#deck > .slide[data-label="Mengapa sekarang"] {
+
+  background-image:
+
+    radial-gradient(
+
+      circle at 95% 10%,
+
+      rgba(44, 54, 139, 0.20),
+
+      transparent 38%
+
+    ),
+
+    radial-gradient(
+
+      circle at 5% 90%,
+
+      rgba(241, 177, 45, 0.13),
+
+      transparent 35%
+
+    );
+
+}
+
+
+
+#deck > .slide[data-label="Mengapa sekarang"]::before {
+
+  content: "⬡";
+
+  position: absolute;
+
+  top: 4%;
+
+  right: 3%;
+
+  font-size: 220px;
+
+  line-height: 1;
+
+  color: rgba(44, 54, 139, 0.16);
+
+  pointer-events: none;
+
+  z-index: 0;
+
+}
+
+
+
+#deck > .slide[data-label="Mengapa sekarang"]::after {
+
+  content: "⬡";
+
+  position: absolute;
+
+  bottom: 3%;
+
+  left: 2%;
+
+  font-size: 130px;
+
+  line-height: 1;
+
+  color: rgba(241, 177, 45, 0.15);
+
+  pointer-events: none;
+
+  z-index: 0;
+
+}
+
+
+
+/* SLIDE 3 — Green Growth */
+
+#deck > .slide[data-label="Keunikan siswa"] {
+
+  background-image:
+
+    radial-gradient(
+
+      circle at 95% 10%,
+
+      rgba(1, 165, 77, 0.20),
+
+      transparent 40%
+
+    ),
+
+    radial-gradient(
+
+      circle at 5% 90%,
+
+      rgba(44, 54, 139, 0.10),
+
+      transparent 35%
+
+    );
+
+}
+
+
+
+#deck > .slide[data-label="Keunikan siswa"]::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: 5%;
+
+  right: 4%;
+
+  width: 180px;
+
+  height: 180px;
+
+  border: 3px solid rgba(1, 165, 77, 0.18);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  z-index: 0;
+
+}
+
+
+
+#deck > .slide[data-label="Keunikan siswa"]::after {
+
+  content: "";
+
+  position: absolute;
+
+  bottom: 4%;
+
+  left: 2%;
+
+  width: 110px;
+
+  height: 110px;
+
+  border: 2px solid rgba(1, 165, 77, 0.15);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  z-index: 0;
+
+}
+
+
+
+/* Isi slide tetap di depan dekorasi */
+
+#deck > .slide[data-label="Mengapa sekarang"] > *,
+
+#deck > .slide[data-label="Keunikan siswa"] > * {
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE DYNAMIC — SLIDE 3 COLOR CARDS
+
+   Hanya dekorasi 5 kartu
+
+   ========================================= */
+
+
+
+/* Tampilan dasar kelima kartu */
+
+#deck > .slide[data-label="Keunikan siswa"] .feature {
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    145deg,
+
+    #ffffff 65%,
+
+    var(--card-soft, #f4f7ff)
+
+  );
+
+
+
+  border: 1px solid var(--card-border, #dfe5f2);
+
+  border-top: 4px solid var(--card-accent, #01a54d);
+
+
+
+  box-shadow: 0 8px 24px rgba(44, 54, 139, 0.07);
+
+
+
+  transition:
+
+    transform 0.3s ease,
+
+    box-shadow 0.3s ease,
+
+    border-color 0.3s ease;
+
+}
+
+
+
+/* Warna berbeda untuk setiap kartu */
+
+#deck > .slide[data-label="Keunikan siswa"] .feature:nth-child(1) {
+
+  --card-accent: #01a54d;
+
+  --card-soft: #e8f7ed;
+
+  --card-border: #ccebd8;
+
+}
+
+
+
+#deck > .slide[data-label="Keunikan siswa"] .feature:nth-child(2) {
+
+  --card-accent: #2c368b;
+
+  --card-soft: #e9ecff;
+
+  --card-border: #d8ddf5;
+
+}
+
+
+
+#deck > .slide[data-label="Keunikan siswa"] .feature:nth-child(3) {
+
+  --card-accent: #f1b12d;
+
+  --card-soft: #fff3d8;
+
+  --card-border: #f5e4b9;
+
+}
+
+
+
+#deck > .slide[data-label="Keunikan siswa"] .feature:nth-child(4) {
+
+  --card-accent: #078348;
+
+  --card-soft: #e6f6ee;
+
+  --card-border: #cce9d9;
+
+}
+
+
+
+#deck > .slide[data-label="Keunikan siswa"] .feature:nth-child(5) {
+
+  --card-accent: #6875c5;
+
+  --card-soft: #ebedfc;
+
+  --card-border: #d9def7;
+
+}
+
+
+
+/* Dekorasi lingkaran transparan */
+
+#deck > .slide[data-label="Keunikan siswa"] .feature::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 105px;
+
+  height: 105px;
+
+  right: -38px;
+
+  bottom: -48px;
+
+
+
+  border: 12px solid var(--card-accent);
+
+  border-radius: 50%;
+
+  opacity: 0.10;
+
+
+
+  pointer-events: none;
+
+  z-index: -1;
+
+}
+
+
+
+/* Warna judul mengikuti karakter kartu */
+
+#deck > .slide[data-label="Keunikan siswa"] .feature h3 {
+
+  color: var(--card-accent);
+
+}
+
+
+
+/* Efek hover */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Keunikan siswa"] .feature:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 18px 38px rgba(44, 54, 139, 0.16);
+
+    border-color: var(--card-accent);
+
+  }
+
+}
+
+
+
+/* Mengurangi animasi jika diperlukan */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Keunikan siswa"] .feature {
+
+    transition: none;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE DYNAMIC — SLIDE 3 PILL CARDS
+
+   Dekorasi 5 kotak Keunikan Siswa
+
+   ========================================= */
+
+
+
+/* Tampilan dasar kartu */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div {
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    145deg,
+
+    #ffffff 60%,
+
+    var(--card-soft)
+
+  );
+
+
+
+  border: 1px solid var(--card-border);
+
+  border-top: 4px solid var(--card-accent);
+
+
+
+  box-shadow: 0 10px 28px rgba(44, 54, 139, 0.08);
+
+
+
+  transition:
+
+    transform 0.3s ease,
+
+    box-shadow 0.3s ease,
+
+    border-color 0.3s ease;
+
+}
+
+
+
+/* Kartu 1 — Potensi kognitif */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(1) {
+
+  --card-accent: #01a54d;
+
+  --card-soft: #e8f7ed;
+
+  --card-border: #ccebd8;
+
+}
+
+
+
+/* Kartu 2 — Minat & bakat */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(2) {
+
+  --card-accent: #2c368b;
+
+  --card-soft: #e9ecff;
+
+  --card-border: #d8ddf5;
+
+}
+
+
+
+/* Kartu 3 — Preferensi belajar */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(3) {
+
+  --card-accent: #f1b12d;
+
+  --card-soft: #fff3d8;
+
+  --card-border: #f5e4b9;
+
+}
+
+
+
+/* Kartu 4 — Kepribadian */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(4) {
+
+  --card-accent: #078348;
+
+  --card-soft: #e6f6ee;
+
+  --card-border: #cce9d9;
+
+}
+
+
+
+/* Kartu 5 — Kesejahteraan */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(5) {
+
+  --card-accent: #6875c5;
+
+  --card-soft: #ebedfc;
+
+  --card-border: #d9def7;
+
+}
+
+
+
+/* Judul kartu mengikuti warna aksen */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid b {
+
+  color: var(--card-accent);
+
+}
+
+
+
+/* Dekorasi lingkaran transparan */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div::after {
+
+  content: "";
+
+  position: absolute;
+
+
+
+  width: 105px;
+
+  height: 105px;
+
+  right: -40px;
+
+  bottom: -50px;
+
+
+
+  border: 12px solid var(--card-accent);
+
+  border-radius: 50%;
+
+  opacity: 0.12;
+
+
+
+  pointer-events: none;
+
+  z-index: -1;
+
+}
+
+
+
+/* Efek hover */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 20px 40px rgba(44, 54, 139, 0.16);
+
+    border-color: var(--card-accent);
+
+  }
+
+}
+
+
+
+/* Aksesibilitas animasi */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Keunikan siswa"] .pill-grid > div {
+
+    transition: none;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 3 CARD ALIGNMENT
+
+   Dua kartu bawah berada di tengah
+
+   ========================================= */
+
+
+
+@media (min-width: 1001px) {
+
+
+
+  /* Membagi area menjadi 6 kolom */
+
+  #deck > .slide[data-label="Keunikan siswa"] .pill-grid {
+
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+  }
+
+
+
+  /* Tiga kartu atas, masing-masing 2 kolom */
+
+  #deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(-n+3) {
+
+    grid-column: span 2;
+
+  }
+
+
+
+  /* Kartu keempat bergeser ke tengah */
+
+  #deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(4) {
+
+    grid-column: 2 / span 2;
+
+  }
+
+
+
+  /* Kartu kelima berada di sebelahnya */
+
+  #deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(5) {
+
+    grid-column: 4 / span 2;
+
+  }
+
+
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 3 NEW CARD COLORS
+
+   Ungu lavender & coral peach
+
+   ========================================= */
+
+
+
+/* Kartu 4 — Kepribadian */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(4) {
+
+  --card-accent: #8B5CF6;
+
+  --card-soft: #F4EDFF;
+
+  --card-border: #DDD0FA;
+
+}
+
+
+
+/* Kartu 5 — Kesejahteraan */
+
+#deck > .slide[data-label="Keunikan siswa"] .pill-grid > div:nth-child(5) {
+
+  --card-accent: #F07863;
+
+  --card-soft: #FFF0EB;
+
+  --card-border: #F8D4CB;
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE DYNAMIC — SLIDE 2 THREE PILLARS
+
+   Dekorasi 3 kartu tanpa mengubah struktur
+
+   ========================================= */
+
+
+
+/* Tampilan dasar ketiga kartu */
+
+#deck > .slide[data-label="Mengapa sekarang"] .feature {
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    145deg,
+
+    #ffffff 58%,
+
+    var(--pillar-soft)
+
+  );
+
+
+
+  border: 1px solid var(--pillar-border);
+
+  border-bottom: 5px solid var(--pillar-accent);
+
+
+
+  box-shadow: 0 10px 28px rgba(44, 54, 139, 0.08);
+
+
+
+  transition:
+
+    transform 0.3s ease,
+
+    box-shadow 0.3s ease,
+
+    border-color 0.3s ease;
+
+}
+
+
+
+/* Kartu 1 — Kenali */
+
+#deck > .slide[data-label="Mengapa sekarang"] .feature:nth-child(1) {
+
+  --pillar-accent: #01a54d;
+
+  --pillar-soft: #e7f7ee;
+
+  --pillar-border: #ccebd8;
+
+}
+
+
+
+/* Kartu 2 — Dampingi */
+
+#deck > .slide[data-label="Mengapa sekarang"] .feature:nth-child(2) {
+
+  --pillar-accent: #d69a15;
+
+  --pillar-soft: #fff4d9;
+
+  --pillar-border: #f3e2b7;
+
+}
+
+
+
+/* Kartu 3 — Kembangkan */
+
+#deck > .slide[data-label="Mengapa sekarang"] .feature:nth-child(3) {
+
+  --pillar-accent: #2c368b;
+
+  --pillar-soft: #e9edff;
+
+  --pillar-border: #d8def5;
+
+}
+
+
+
+/* Judul mengikuti warna kartu */
+
+#deck > .slide[data-label="Mengapa sekarang"] .feature h3 {
+
+  color: var(--pillar-accent);
+
+}
+
+
+
+/* Dekorasi hexagon di sudut kanan */
+
+#deck > .slide[data-label="Mengapa sekarang"] .feature::after {
+
+  content: "⬡";
+
+  position: absolute;
+
+  right: -12px;
+
+  bottom: -45px;
+
+
+
+  font-size: 135px;
+
+  line-height: 1;
+
+  color: var(--pillar-accent);
+
+  opacity: 0.10;
+
+
+
+  pointer-events: none;
+
+  z-index: -1;
+
+}
+
+
+
+/* Efek hover */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Mengapa sekarang"] .feature:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 20px 42px rgba(44, 54, 139, 0.16);
+
+    border-color: var(--pillar-accent);
+
+  }
+
+}
+
+
+
+/* Aksesibilitas animasi */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Mengapa sekarang"] .feature {
+
+    transition: none;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE DYNAMIC — SLIDE 4 JOURNEY
+
+   Dekorasi tahapan tanpa mengubah layout
+
+   ========================================= */
+
+
+
+/* Tampilan dasar ketiga kartu */
+
+#deck > .slide[data-label="Pendekatan"] .step {
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    135deg,
+
+    #ffffff 55%,
+
+    var(--journey-soft)
+
+  );
+
+
+
+  border: 1px solid var(--journey-border);
+
+  border-left: 5px solid var(--journey-accent);
+
+
+
+  box-shadow: 0 10px 28px rgba(44, 54, 139, 0.08);
+
+
+
+  transition:
+
+    transform 0.3s ease,
+
+    box-shadow 0.3s ease,
+
+    border-color 0.3s ease;
+
+}
+
+
+
+/* Tahap 1 — Mengenali diri */
+
+#deck > .slide[data-label="Pendekatan"] .step:nth-of-type(1) {
+
+  --journey-accent: #01a54d;
+
+  --journey-soft: #e8f8ef;
+
+  --journey-border: #ccebd8;
+
+}
+
+
+
+/* Tahap 2 — Mencoba pengalaman */
+
+#deck > .slide[data-label="Pendekatan"] .step:nth-of-type(3) {
+
+  --journey-accent: #2c368b;
+
+  --journey-soft: #e9edff;
+
+  --journey-border: #d8ddf5;
+
+}
+
+
+
+/* Tahap 3 — Menentukan langkah */
+
+#deck > .slide[data-label="Pendekatan"] .step:nth-of-type(5) {
+
+  --journey-accent: #d99a15;
+
+  --journey-soft: #fff4dc;
+
+  --journey-border: #f5e4b9;
+
+}
+
+
+
+/* Angka mengikuti warna tahapan */
+
+#deck > .slide[data-label="Pendekatan"] .step span {
+
+  color: var(--journey-accent);
+
+}
+
+
+
+/* Dekorasi lingkaran */
+
+#deck > .slide[data-label="Pendekatan"] .step::after {
+
+  content: "";
+
+  position: absolute;
+
+
+
+  width: 120px;
+
+  height: 120px;
+
+  right: -40px;
+
+  bottom: -55px;
+
+
+
+  border: 13px solid var(--journey-accent);
+
+  border-radius: 50%;
+
+  opacity: 0.09;
+
+
+
+  pointer-events: none;
+
+  z-index: -1;
+
+}
+
+
+
+/* Efek hover */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Pendekatan"] .step:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 20px 42px rgba(44, 54, 139, 0.16);
+
+    border-color: var(--journey-accent);
+
+  }
+
+}
+
+
+
+/* Menghormati pengaturan pengurangan animasi */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Pendekatan"] .step {
+
+    transition: none;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE DYNAMIC — SLIDE 5 DUAL EXPERTISE
+
+   Dekorasi 2 kartu Tentang Beehive
+
+   ========================================= */
+
+
+
+/* Tampilan dasar kedua kartu */
+
+#deck > .slide[data-label="Tentang Beehive"] .split > .feature.big {
+
+  --dual-accent: #2c368b;
+
+  --dual-soft: #edf0ff;
+
+  --dual-border: #ccd3f4;
+
+
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    135deg,
+
+    #ffffff 45%,
+
+    var(--dual-soft)
+
+  );
+
+
+
+  border: 1px solid var(--dual-border);
+
+  border-bottom: 5px solid var(--dual-accent);
+
+
+
+  box-shadow: 0 10px 28px rgba(44, 54, 139, 0.09);
+
+
+
+  transition:
+
+    transform 0.3s ease,
+
+    box-shadow 0.3s ease,
+
+    border-color 0.3s ease;
+
+}
+
+
+
+/* Peran 02 — Hijau Beehive */
+
+#deck > .slide[data-label="Tentang Beehive"] .split > .feature.big.green-card {
+
+  --dual-accent: #078348;
+
+  --dual-soft: #e4f7eb;
+
+  --dual-border: #bce7ce;
+
+}
+
+
+
+/* Judul mengikuti warna masing-masing */
+
+#deck > .slide[data-label="Tentang Beehive"] .split > .feature.big h3 {
+
+  color: var(--dual-accent);
+
+}
+
+
+
+/* Label PERAN */
+
+#deck > .slide[data-label="Tentang Beehive"] .split > .feature.big .mini {
+
+  color: var(--dual-accent);
+
+}
+
+
+
+/* Dekorasi hexagon transparan */
+
+#deck > .slide[data-label="Tentang Beehive"] .split > .feature.big::after {
+
+  content: "⬡";
+
+  position: absolute;
+
+  right: 15px;
+
+  bottom: -58px;
+
+
+
+  font-size: 180px;
+
+  line-height: 1;
+
+  color: var(--dual-accent);
+
+  opacity: 0.11;
+
+
+
+  pointer-events: none;
+
+  z-index: -1;
+
+}
+
+
+
+/* Efek hover elegan */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Tentang Beehive"] .split > .feature.big:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 20px 42px rgba(44, 54, 139, 0.16);
+
+    border-color: var(--dual-accent);
+
+  }
+
+}
+
+
+
+/* Mengurangi animasi jika diperlukan */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Tentang Beehive"] .split > .feature.big {
+
+    transition: none;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   LOGO RESMI BEEHIVE — HEADER
+
+   ========================================= */
+
+
+
+.top .brand {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #ffffff;
+
+  border-radius: 12px;
+
+  padding: 5px 12px;
+
+}
+
+
+
+.top .brand-logo {
+
+  display: block;
+
+  width: 145px;
+
+  max-width: 100%;
+
+  height: auto;
+
+  object-fit: contain;
+
+}
+
+
+
+/* =========================================
+
+   FINAL FIX — HEADER LOGO BEEHIVE
+
+   ========================================= */
+
+
+
+/* Header tetap setinggi 68px */
+
+.app > .top {
+
+  height: 68px;
+
+  min-height: 68px;
+
+  max-height: 68px;
+
+  flex-shrink: 0;
+
+}
+
+
+
+/* Wadah logo tidak membesar */
+
+.app > .top .brand {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+
+
+  width: 155px;
+
+  height: 48px;
+
+  flex: 0 0 155px;
+
+
+
+  padding: 0;
+
+  margin: 0;
+
+  background: #ffffff;
+
+  overflow: hidden;
+
+}
+
+
+
+/* Logo asli menyesuaikan header */
+
+.app > .top .brand .brand-logo {
+
+  display: block;
+
+  width: 150px;
+
+  height: 42px;
+
+  max-width: 100%;
+
+  max-height: 100%;
+
+  object-fit: contain;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+
+/* Tinggi header untuk layar kecil */
+
+@media (max-width: 650px) {
+
+  .app > .top {
+
+    height: 60px;
+
+    min-height: 60px;
+
+    max-height: 60px;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   FIX — LOGO SLIDE 14 BEEHIVE
+
+   ========================================= */
+
+
+
+/* Wadah logo penutup */
+
+#deck .slide.ending .ending-brand {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 220px;
+
+  max-width: 100%;
+
+  height: 85px;
+
+  margin: 12px auto 0;
+
+  padding: 0;
+
+  overflow: hidden;
+
+}
+
+
+
+/* Batasi ukuran gambar logo */
+
+#deck .slide.ending .ending-brand img.ending-logo {
+
+  display: block;
+
+  width: 190px;
+
+  max-width: 100%;
+
+  height: 65px;
+
+  max-height: 100%;
+
+  object-fit: contain;
+
+  background: #ffffff;
+
+  padding: 8px 12px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+}
+
+
+
+/* Pastikan konten penutup berada di tengah */
+
+#deck .slide.ending {
+
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+
+
+#deck .slide.ending .ending-content {
+
+  width: 100%;
+
+  margin: 0 auto;
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — POSISI LOGO PENUTUP
+
+   ========================================= */
+
+
+
+#deck .slide.ending .ending-brand {
+
+  transform: translateY(-20px);
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — BACKGROUND SLIDE 2–13
+
+   KONSEP C: SOFT + BOLD + COLORFUL
+
+   ========================================= */
+
+
+
+/* SLIDE 2 — Soft Blue & Yellow */
+
+#deck > .slide[data-label="Mengapa sekarang"] {
+
+  background:
+
+    radial-gradient(circle at 90% 15%,
+
+      rgba(255,184,0,.28), transparent 38%),
+
+    linear-gradient(135deg, #EAF0FF, #FFFFFF 55%, #FFF1C9);
+
+}
+
+
+
+/* SLIDE 3 — Warm Yellow */
+
+#deck > .slide[data-label="Keunikan siswa"] {
+
+  background:
+
+    radial-gradient(circle at 10% 90%,
+
+      rgba(0,62,211,.16), transparent 40%),
+
+    linear-gradient(135deg, #FFF0BC, #FFF9EA 60%, #EAF0FF);
+
+}
+
+
+
+/* SLIDE 4 — Bold Beehive Blue */
+
+#deck > .slide[data-label="Pendekatan"] {
+
+  background:
+
+    radial-gradient(circle at 90% 10%,
+
+      rgba(255,184,0,.23), transparent 42%),
+
+    linear-gradient(135deg, #002C9B, #003ED3 65%, #255FE6);
+
+  color: #FFFFFF;
+
+}
+
+
+
+#deck > .slide[data-label="Pendekatan"] h2,
+
+#deck > .slide[data-label="Pendekatan"] .lead {
+
+  color: #FFFFFF;
+
+}
+
+
+
+#deck > .slide[data-label="Pendekatan"] .green,
+
+#deck > .slide[data-label="Pendekatan"] .section-tag {
+
+  color: #FFCE45;
+
+}
+
+
+
+/* SLIDE 5 — Soft Corporate */
+
+#deck > .slide[data-label="Tentang Beehive"] {
+
+  background:
+
+    radial-gradient(circle at 95% 15%,
+
+      rgba(255,184,0,.24), transparent 38%),
+
+    linear-gradient(120deg, #F2F6FF, #FFFFFF, #E1EAFF);
+
+}
+
+
+
+/* SLIDE 6 — Warm Yellow */
+
+#deck > .slide[data-label="Layanan"] {
+
+  background:
+
+    radial-gradient(circle at 90% 80%,
+
+      rgba(0,62,211,.16), transparent 40%),
+
+    linear-gradient(135deg, #FFE4A0, #FFF5D9 55%, #FFFFFF);
+
+}
+
+
+
+/* SLIDE 7 — Soft Blue */
+
+#deck > .slide[data-label="Jenjang pendidikan"] {
+
+  background:
+
+    radial-gradient(circle at 10% 85%,
+
+      rgba(255,184,0,.27), transparent 38%),
+
+    linear-gradient(135deg, #DCE8FF, #F7FAFF 65%, #FFF2CE);
+
+}
+
+
+
+/* SLIDE 8 — Bold Beehive Blue */
+
+#deck > .slide[data-label="Platform digital"] {
+
+  background:
+
+    radial-gradient(circle at 85% 15%,
+
+      rgba(255,184,0,.24), transparent 40%),
+
+    linear-gradient(135deg, #002C9B, #003ED3 65%, #245DE5);
+
+  color: #FFFFFF;
+
+}
+
+
+
+#deck > .slide[data-label="Platform digital"] h2,
+
+#deck > .slide[data-label="Platform digital"] .lead,
+
+#deck > .slide[data-label="Platform digital"] .check li {
+
+  color: #FFFFFF;
+
+}
+
+
+
+#deck > .slide[data-label="Platform digital"] .green,
+
+#deck > .slide[data-label="Platform digital"] .section-tag {
+
+  color: #FFCE45;
+
+}
+
+
+
+#deck > .slide[data-label="Platform digital"] .check li::before {
+
+  color: #FFB800;
+
+}
+
+
+
+/* SLIDE 9 — Clean & Elegant */
+
+#deck > .slide[data-label="Mekanisme"] {
+
+  background:
+
+    radial-gradient(circle at 95% 5%,
+
+      rgba(255,184,0,.25), transparent 40%),
+
+    linear-gradient(135deg, #F6F9FF, #EAF0FF, #FFFFFF);
+
+}
+
+
+
+/* SLIDE 10 — Soft Yellow */
+
+#deck > .slide[data-label="Laporan"] {
+
+  background:
+
+    radial-gradient(circle at 10% 90%,
+
+      rgba(0,62,211,.15), transparent 40%),
+
+    linear-gradient(135deg, #FFF0BE, #FFF9E9, #EDF3FF);
+
+}
+
+
+
+/* SLIDE 11 — Soft Blue */
+
+#deck > .slide[data-label="Manfaat"] {
+
+  background:
+
+    radial-gradient(circle at 90% 85%,
+
+      rgba(255,184,0,.28), transparent 38%),
+
+    linear-gradient(135deg, #E1EBFF, #FFFFFF 60%, #FFF2CD);
+
+}
+
+
+
+/* SLIDE 12 — Bold Beehive Blue */
+
+#deck > .slide[data-label="Kolaborasi"] {
+
+  background:
+
+    radial-gradient(circle at 90% 10%,
+
+      rgba(255,184,0,.23), transparent 40%),
+
+    linear-gradient(135deg, #002C9B, #003ED3 65%, #245DE5);
+
+  color: #FFFFFF;
+
+}
+
+
+
+#deck > .slide[data-label="Kolaborasi"] h2,
+
+#deck > .slide[data-label="Kolaborasi"] .lead {
+
+  color: #FFFFFF;
+
+}
+
+
+
+#deck > .slide[data-label="Kolaborasi"] .gold,
+
+#deck > .slide[data-label="Kolaborasi"] .section-tag {
+
+  color: #FFCE45;
+
+}
+
+
+
+/* SLIDE 13 — Soft Blue + Golden Glow */
+
+#deck > .slide[data-label="Keberlanjutan"] {
+
+  background:
+
+    radial-gradient(circle at 85% 15%,
+
+      rgba(255,184,0,.30), transparent 40%),
+
+    linear-gradient(135deg, #E4EDFF, #FFFFFF 55%, #FFF0C5);
+
+}
+
+
+
+/* =========================================
+
+   AKSEN DEKORATIF BEEHIVE
+
+   ========================================= */
+
+
+
+/* Hexagon dekoratif mengikuti warna brand */
+
+#deck > .slide:nth-child(n+2):nth-child(-n+13)::before {
+
+  color: rgba(0,62,211,.12);
+
+}
+
+
+
+#deck > .slide:nth-child(n+2):nth-child(-n+13)::after {
+
+  color: rgba(255,184,0,.16);
+
+}
+
+
+
+/* Pada slide biru, dekorasi lebih terang */
+
+#deck > .slide[data-label="Pendekatan"]::before,
+
+#deck > .slide[data-label="Platform digital"]::before,
+
+#deck > .slide[data-label="Kolaborasi"]::before {
+
+  color: rgba(255,255,255,.14);
+
+}
+
+
+
+#deck > .slide[data-label="Pendekatan"]::after,
+
+#deck > .slide[data-label="Platform digital"]::after,
+
+#deck > .slide[data-label="Kolaborasi"]::after {
+
+  color: rgba(255,184,0,.22);
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 6 PASTEL SERVICE CARDS
+
+   ========================================= */
+
+
+
+/* Desain dasar seluruh kartu */
+
+#deck > .slide[data-label="Layanan"] .service-grid article {
+
+  --card-accent: #003ED3;
+
+  --card-soft: #EAF0FF;
+
+  --card-border: #C9D8FF;
+
+
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    140deg,
+
+    #FFFFFF 18%,
+
+    var(--card-soft) 100%
+
+  );
+
+
+
+  border: 1px solid var(--card-border);
+
+  border-top: 5px solid var(--card-accent);
+
+  border-radius: 23px;
+
+
+
+  box-shadow:
+
+    0 8px 20px rgba(0, 62, 211, 0.07),
+
+    0 18px 36px rgba(0, 62, 211, 0.05);
+
+
+
+  transition:
+
+    transform 0.3s ease,
+
+    box-shadow 0.3s ease,
+
+    border-color 0.3s ease;
+
+}
+
+
+
+/* Kartu 1 — Minat & Bakat */
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(1) {
+
+  --card-accent: #15965B;
+
+  --card-soft: #E5F7ED;
+
+  --card-border: #BCE8CE;
+
+}
+
+
+
+/* Kartu 2 — Potensi Kognitif */
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(2) {
+
+  --card-accent: #003ED3;
+
+  --card-soft: #E5EDFF;
+
+  --card-border: #C9D8FF;
+
+}
+
+
+
+/* Kartu 3 — Gaya Belajar */
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(3) {
+
+  --card-accent: #D59A0B;
+
+  --card-soft: #FFF0C9;
+
+  --card-border: #F3DFA5;
+
+}
+
+
+
+/* Kartu 4 — Kepribadian */
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(4) {
+
+  --card-accent: #8256C7;
+
+  --card-soft: #F0E9FF;
+
+  --card-border: #DDD0F7;
+
+}
+
+
+
+/* Kartu 5 — Wellbeing Siswa */
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(5) {
+
+  --card-accent: #D66E4C;
+
+  --card-soft: #FFECE5;
+
+  --card-border: #F6D2C5;
+
+}
+
+
+
+/* Kartu 6 — Kesiapan Sekolah */
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(6) {
+
+  --card-accent: #1984A5;
+
+  --card-soft: #E2F5FC;
+
+  --card-border: #BDE5F3;
+
+}
+
+
+
+/* Kartu 7 — MHCU */
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(7) {
+
+  --card-accent: #B98200;
+
+  --card-soft: #FFF5D9;
+
+  --card-border: #F1DFAF;
+
+}
+
+
+
+/* Nomor kartu mengikuti warna masing-masing */
+
+#deck > .slide[data-label="Layanan"] .service-grid article > span {
+
+  color: var(--card-accent);
+
+}
+
+
+
+/* Dekorasi hexagon transparan */
+
+#deck > .slide[data-label="Layanan"] .service-grid article::after {
+
+  content: "⬡";
+
+  position: absolute;
+
+  right: -12px;
+
+  bottom: -45px;
+
+
+
+  font-size: 125px;
+
+  line-height: 1;
+
+  color: var(--card-accent);
+
+  opacity: 0.10;
+
+
+
+  pointer-events: none;
+
+  z-index: -1;
+
+}
+
+
+
+/* Efek saat kursor menyentuh kartu */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Layanan"] .service-grid article:hover {
+
+    transform: translateY(-7px) scale(1.015);
+
+
+
+    box-shadow:
+
+      0 18px 40px rgba(0, 62, 211, 0.16),
+
+      0 5px 15px rgba(255, 184, 0, 0.10);
+
+
+
+    border-color: var(--card-accent);
+
+  }
+
+}
+
+
+
+/* Menghormati pengaturan animasi */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Layanan"] .service-grid article {
+
+    transition: none;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 6 FLOATING ANIMATION
+
+   ========================================= */
+
+
+
+/* Animasi melayang perlahan */
+
+@keyframes beehiveFloat {
+
+  0%, 100% {
+
+    transform: translateY(0);
+
+  }
+
+
+
+  50% {
+
+    transform: translateY(-8px);
+
+  }
+
+}
+
+
+
+/* Semua kartu bergerak otomatis */
+
+#deck > .slide[data-label="Layanan"] .service-grid article {
+
+  animation: beehiveFloat 4s ease-in-out infinite;
+
+  will-change: transform;
+
+}
+
+
+
+/* Gerakan bergantian antar kartu */
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(2) {
+
+  animation-delay: -0.6s;
+
+}
+
+
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(3) {
+
+  animation-delay: -1.2s;
+
+}
+
+
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(4) {
+
+  animation-delay: -1.8s;
+
+}
+
+
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(5) {
+
+  animation-delay: -2.4s;
+
+}
+
+
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(6) {
+
+  animation-delay: -3s;
+
+}
+
+
+
+#deck > .slide[data-label="Layanan"] .service-grid article:nth-child(7) {
+
+  animation-delay: -3.6s;
+
+}
+
+
+
+/* Saat disentuh kursor, kartu berhenti dan terangkat */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Layanan"] .service-grid article:hover {
+
+    animation-play-state: paused;
+
+    transform: translateY(-10px) scale(1.025);
+
+    box-shadow:
+
+      0 22px 45px rgba(0, 62, 211, 0.18),
+
+      0 8px 20px rgba(255, 184, 0, 0.12);
+
+  }
+
+}
+
+
+
+/* Matikan gerakan jika pengguna memilih animasi minimal */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Layanan"] .service-grid article {
+
+    animation: none;
+
+    will-change: auto;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 6 HONEYCOMB DECORATION
+
+   ========================================= */
+
+
+
+/* Area slide untuk dekorasi */
+
+#deck > .slide[data-label="Layanan"] {
+
+  isolation: isolate;
+
+}
+
+
+
+/* Pola sarang lebah kanan bawah */
+
+#deck > .slide[data-label="Layanan"]::after {
+
+  content: "⬡  ⬡\A  ⬡  ⬡\A ⬡  ⬡";
+
+  white-space: pre;
+
+
+
+  position: absolute;
+
+  left: auto;
+
+  right: 4%;
+
+  bottom: 7%;
+
+
+
+  font-family: Arial, sans-serif;
+
+  font-size: 75px;
+
+  line-height: 0.75;
+
+  letter-spacing: -8px;
+
+
+
+  color: rgba(0, 62, 211, 0.15);
+
+  pointer-events: none;
+
+  z-index: 0;
+
+
+
+  animation: honeycombDrift 7s ease-in-out infinite;
+
+}
+
+
+
+/* Cahaya lembut di kanan bawah */
+
+#deck > .slide[data-label="Layanan"]::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: auto;
+
+  left: auto;
+
+  right: -6%;
+
+  bottom: -15%;
+
+
+
+  width: 420px;
+
+  height: 420px;
+
+  border-radius: 50%;
+
+
+
+  background: radial-gradient(
+
+    circle,
+
+    rgba(255, 184, 0, 0.18),
+
+    rgba(0, 62, 211, 0.08) 45%,
+
+    transparent 70%
+
+  );
+
+
+
+  pointer-events: none;
+
+  z-index: 0;
+
+}
+
+
+
+/* Animasi dekorasi perlahan */
+
+@keyframes honeycombDrift {
+
+  0%, 100% {
+
+    transform: translateY(0);
+
+  }
+
+
+
+  50% {
+
+    transform: translateY(-12px);
+
+  }
+
+}
+
+
+
+/* Konten tetap di atas dekorasi */
+
+#deck > .slide[data-label="Layanan"] > * {
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+
+/* Menghormati pengaturan animasi */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Layanan"]::after {
+
+    animation: none;
+
+  }
+
+}
+
+
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 4 INTERACTIVE JOURNEY
+
+   ========================================= */
+
+
+
+/* Tampilan dasar ketiga kartu */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step {
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    135deg,
+
+    #FFFFFF 35%,
+
+    var(--journey-soft)
+
+  );
+
+
+
+  border: 1px solid var(--journey-border);
+
+  border-top: 5px solid var(--journey-accent);
+
+  border-left: 5px solid var(--journey-accent);
+
+  border-radius: 24px;
+
+
+
+  box-shadow:
+
+    0 12px 30px rgba(0, 0, 0, 0.10),
+
+    0 4px 12px rgba(255, 184, 0, 0.08);
+
+
+
+  cursor: pointer;
+
+
+
+  transition:
+
+    transform 0.3s ease,
+
+    box-shadow 0.3s ease,
+
+    border-color 0.3s ease;
+
+}
+
+
+
+/* Warna kartu 1 */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step:nth-of-type(1) {
+
+  --journey-accent: #009C55;
+
+  --journey-soft: #E4F8EE;
+
+  --journey-border: #BCE8CE;
+
+}
+
+
+
+/* Warna kartu 2 */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step:nth-of-type(3) {
+
+  --journey-accent: #003ED3;
+
+  --journey-soft: #E8ECFF;
+
+  --journey-border: #CCD5FF;
+
+}
+
+
+
+/* Warna kartu 3 */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step:nth-of-type(5) {
+
+  --journey-accent: #D99A00;
+
+  --journey-soft: #FFF0C7;
+
+  --journey-border: #F2DB9A;
+
+}
+
+
+
+/* Warna angka */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step span {
+
+  color: var(--journey-accent);
+
+}
+
+
+
+/* Dekorasi hexagon */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step::before {
+
+  content: "⬡";
+
+  position: absolute;
+
+  right: 16px;
+
+  top: -35px;
+
+  font-size: 130px;
+
+  line-height: 1;
+
+  color: var(--journey-accent);
+
+  opacity: 0.09;
+
+  pointer-events: none;
+
+}
+
+
+
+/* Dekorasi lingkaran */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 125px;
+
+  height: 125px;
+
+  right: -42px;
+
+  bottom: -55px;
+
+  border: 13px solid var(--journey-accent);
+
+  border-radius: 50%;
+
+  opacity: 0.12;
+
+  pointer-events: none;
+
+}
+
+
+
+/* Judul dan deskripsi tetap di atas dekorasi */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step > * {
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+
+/* Efek bergerak ketika diklik */
+
+@keyframes journeyClick {
+
+  0% {
+
+    transform: translateY(0) scale(1);
+
+  }
+
+
+
+  40% {
+
+    transform: translateY(-14px) scale(1.035);
+
+  }
+
+
+
+  70% {
+
+    transform: translateY(-7px) scale(1.015);
+
+  }
+
+
+
+  100% {
+
+    transform: translateY(0) scale(1);
+
+  }
+
+}
+
+
+
+#deck > .slide[data-label="Pendekatan"] .journey .step.is-clicked {
+
+  animation: journeyClick 0.65s ease;
+
+  box-shadow:
+
+    0 22px 45px rgba(0, 62, 211, 0.22),
+
+    0 8px 20px rgba(255, 184, 0, 0.16);
+
+}
+
+
+
+/* Tidak bergerak otomatis */
+
+#deck > .slide[data-label="Pendekatan"] .journey .step:not(.is-clicked) {
+
+  animation: none;
+
+}
+
+
+
+/* Aksesibilitas */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Pendekatan"] .journey .step {
+
+    animation: none !important;
+
+    transition: none;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 5 PREMIUM CARDS
+
+   ========================================= */
+
+
+
+#deck > .slide[data-label="Tentang Beehive"] .split > .feature.big {
+
+  --accent: #003ED3;
+
+  --soft: #E5ECFF;
+
+
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    135deg, #FFFFFF 20%, var(--soft) 100%
+
+  );
+
+
+
+  border: 1px solid rgba(0,62,211,.18);
+
+  border-bottom: 5px solid var(--accent);
+
+  border-radius: 25px;
+
+
+
+  box-shadow:
+
+    0 12px 28px rgba(0,62,211,.09),
+
+    0 5px 12px rgba(0,0,0,.04);
+
+
+
+  cursor: pointer;
+
+  transition: box-shadow .3s ease;
+
+}
+
+
+
+/* Kartu kedua */
+
+#deck > .slide[data-label="Tentang Beehive"] .split > .feature.big:nth-child(2) {
+
+  --accent: #00884C;
+
+  --soft: #E1F8EC;
+
+  border-color: rgba(0,136,76,.2);
+
+  border-bottom-color: var(--accent);
+
+}
+
+
+
+/* Warna judul */
+
+#deck > .slide[data-label="Tentang Beehive"] .feature.big h3,
+
+#deck > .slide[data-label="Tentang Beehive"] .feature.big .mini {
+
+  color: var(--accent);
+
+}
+
+
+
+/* Hexagon dekoratif */
+
+#deck > .slide[data-label="Tentang Beehive"] .feature.big::after {
+
+  content: "⬡";
+
+  position: absolute;
+
+  right: 18px;
+
+  bottom: -60px;
+
+  font-size: 180px;
+
+  line-height: 1;
+
+  color: var(--accent);
+
+  opacity: .12;
+
+  pointer-events: none;
+
+  animation: beehiveHexFloat 5s ease-in-out infinite;
+
+}
+
+
+
+/* Hexagon kartu kedua berwarna kuning */
+
+#deck > .slide[data-label="Tentang Beehive"] .feature.big:nth-child(2)::after {
+
+  color: #FFB800;
+
+}
+
+
+
+/* Cahaya lembut */
+
+#deck > .slide[data-label="Tentang Beehive"] .feature.big::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+
+    110deg,
+
+    transparent 25%,
+
+    rgba(255,255,255,.55) 48%,
+
+    transparent 70%
+
+  );
+
+  transform: translateX(-130%);
+
+  transition: transform .75s ease;
+
+  pointer-events: none;
+
+}
+
+
+
+/* Cahaya melintas ketika hover */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Tentang Beehive"] .feature.big:hover::before {
+
+    transform: translateX(130%);
+
+  }
+
+}
+
+
+
+/* Gerakan hexagon */
+
+@keyframes beehiveHexFloat {
+
+  0%, 100% {
+
+    transform: translateY(0) rotate(0deg);
+
+  }
+
+  50% {
+
+    transform: translateY(-12px) rotate(8deg);
+
+  }
+
+}
+
+
+
+/* Animasi saat kartu diklik */
+
+@keyframes beehiveCardPop {
+
+  0%, 100% {
+
+    transform: translateY(0) scale(1);
+
+  }
+
+  45% {
+
+    transform: translateY(-12px) scale(1.025);
+
+  }
+
+  75% {
+
+    transform: translateY(-5px) scale(1.01);
+
+  }
+
+}
+
+
+
+#deck > .slide[data-label="Tentang Beehive"] .feature.big.is-clicked {
+
+  animation: beehiveCardPop .65s ease;
+
+  box-shadow: 0 22px 42px rgba(0,62,211,.18);
+
+}
+
+
+
+/* Pastikan teks di atas dekorasi */
+
+#deck > .slide[data-label="Tentang Beehive"] .feature.big > * {
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+
+/* Pengaturan animasi minimal */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Tentang Beehive"] .feature.big,
+
+  #deck > .slide[data-label="Tentang Beehive"] .feature.big::after,
+
+  #deck > .slide[data-label="Tentang Beehive"] .feature.big::before {
+
+    animation: none !important;
+
+    transition: none !important;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 7 EDUCATION JOURNEY
+
+   ========================================= */
+
+
+
+/* Desain dasar empat kartu */
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div {
+
+  --edu-accent: #003ED3;
+
+  --edu-soft: #E5EDFF;
+
+
+
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+
+
+  background: linear-gradient(
+
+    145deg,
+
+    #FFFFFF 15%,
+
+    var(--edu-soft) 100%
+
+  );
+
+
+
+  border: 1px solid var(--edu-accent);
+
+  border-top: 6px solid var(--edu-accent);
+
+  border-radius: 26px;
+
+
+
+  box-shadow:
+
+    0 12px 30px rgba(0,62,211,.08),
+
+    0 5px 15px rgba(0,0,0,.04);
+
+
+
+  cursor: pointer;
+
+
+
+  transform: perspective(900px)
+
+    rotateX(0deg) rotateY(0deg);
+
+
+
+  transition:
+
+    transform .45s cubic-bezier(.2,.8,.2,1),
+
+    box-shadow .45s ease;
+
+}
+
+
+
+/* Warna masing-masing jenjang */
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div:nth-child(1) {
+
+  --edu-accent: #00A56A;
+
+  --edu-soft: #E4F8EE;
+
+}
+
+
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div:nth-child(2) {
+
+  --edu-accent: #003ED3;
+
+  --edu-soft: #E5EDFF;
+
+}
+
+
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div:nth-child(3) {
+
+  --edu-accent: #D99A00;
+
+  --edu-soft: #FFF0C8;
+
+}
+
+
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div:nth-child(4) {
+
+  --edu-accent: #8658D0;
+
+  --edu-soft: #F0E8FF;
+
+}
+
+
+
+/* Label SD, SMP, SMA/MA, SMK */
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div > b {
+
+  color: var(--edu-accent);
+
+  position: relative;
+
+  z-index: 2;
+
+}
+
+
+
+/* Teks selalu terlihat */
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div > h3,
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div > p {
+
+  position: relative;
+
+  z-index: 2;
+
+}
+
+
+
+/* Hexagon dekoratif */
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div::after {
+
+  content: "⬡";
+
+  position: absolute;
+
+  right: -15px;
+
+  bottom: -48px;
+
+
+
+  font-size: 155px;
+
+  line-height: 1;
+
+  color: var(--edu-accent);
+
+  opacity: .12;
+
+
+
+  pointer-events: none;
+
+  animation: eduHexFloat 5s ease-in-out infinite;
+
+}
+
+
+
+/* Efek cahaya emas */
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+
+
+  background: linear-gradient(
+
+    115deg,
+
+    transparent 20%,
+
+    rgba(255,184,0,.22) 48%,
+
+    transparent 75%
+
+  );
+
+
+
+  transform: translateX(-150%);
+
+  transition: transform .8s ease;
+
+  pointer-events: none;
+
+  z-index: 1;
+
+}
+
+
+
+/* Efek 3D ketika hover */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Jenjang pendidikan"] .levels > div:hover {
+
+    transform:
+
+      perspective(900px)
+
+      rotateX(3deg)
+
+      rotateY(-4deg)
+
+      translateY(-10px);
+
+
+
+    box-shadow:
+
+      0 24px 45px rgba(0,62,211,.18),
+
+      0 8px 20px rgba(255,184,0,.12);
+
+  }
+
+
+
+  #deck > .slide[data-label="Jenjang pendidikan"] .levels > div:hover::before {
+
+    transform: translateX(150%);
+
+  }
+
+}
+
+
+
+/* Hexagon bergerak */
+
+@keyframes eduHexFloat {
+
+  0%, 100% {
+
+    transform: translateY(0) rotate(0deg);
+
+  }
+
+  50% {
+
+    transform: translateY(-14px) rotate(9deg);
+
+  }
+
+}
+
+
+
+/* Animasi saat diklik */
+
+@keyframes eduCardBounce {
+
+  0% {
+
+    transform: scale(1);
+
+  }
+
+  35% {
+
+    transform: scale(1.06) translateY(-15px);
+
+  }
+
+  65% {
+
+    transform: scale(.98) translateY(3px);
+
+  }
+
+  100% {
+
+    transform: scale(1);
+
+  }
+
+}
+
+
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div.edu-clicked {
+
+  animation: eduCardBounce .7s ease;
+
+}
+
+
+
+/* Cahaya pada kartu terpilih */
+
+#deck > .slide[data-label="Jenjang pendidikan"] .levels > div.edu-selected {
+
+  box-shadow:
+
+    0 0 0 3px var(--edu-accent),
+
+    0 20px 45px rgba(0,62,211,.18),
+
+    0 0 35px rgba(255,184,0,.16);
+
+}
+
+
+
+/* Aksesibilitas */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Jenjang pendidikan"] .levels > div,
+
+  #deck > .slide[data-label="Jenjang pendidikan"] .levels > div::after,
+
+  #deck > .slide[data-label="Jenjang pendidikan"] .levels > div::before {
+
+    animation: none !important;
+
+    transition: none !important;
+
+  }
+
+}
+
+
+
+/* =========================================
+
+   BEEHIVE — SLIDE 8 PLAYFUL CURVES
+
+   ========================================= */
+
+
+
+/* Area daftar fitur */
+
+#deck > .slide[data-label="Platform digital"] .check {
+
+  position: relative;
+
+  isolation: isolate;
+
+}
+
+
+
+/* Setiap baris fitur */
+
+#deck > .slide[data-label="Platform digital"] .check li {
+
+  position: relative;
+
+  z-index: 1;
+
+  border-radius: 16px;
+
+  padding: 10px 18px 10px 42px;
+
+  margin-bottom: 10px;
+
+
+
+  background: rgba(255, 255, 255, 0.035);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+
+
+  transition:
+
+    background 0.3s ease,
+
+    transform 0.3s ease,
+
+    box-shadow 0.3s ease;
+
+}
+
+
+
+/* Garis lengkung di sisi kanan tulisan */
+
+#deck > .slide[data-label="Platform digital"] .check li::after {
+
+  content: "";
+
+  position: absolute;
+
+
+
+  right: 8px;
+
+  top: 50%;
+
+
+
+  width: 30px;
+
+  height: 24px;
+
+
+
+  border-top: 3px solid #FFB800;
+
+  border-right: 3px solid #FFB800;
+
+  border-radius: 0 22px 0 0;
+
+
+
+  transform: translateY(-50%) rotate(15deg);
+
+  opacity: 0.65;
+
+
+
+  pointer-events: none;
+
+}
+
+
+
+/* Garis melengkung besar di belakang daftar */
+
+#deck > .slide[data-label="Platform digital"] .check::before {
+
+  content: "";
+
+  position: absolute;
+
+
+
+  left: -18px;
+
+  top: -12px;
+
+
+
+  width: 70px;
+
+  height: calc(100% + 24px);
+
+
+
+  border-left: 3px dashed rgba(255, 184, 0, 0.55);
+
+  border-radius: 55% 0 0 55%;
+
+
+
+  pointer-events: none;
+
+}
+
+
+
+/* Efek saat kursor diarahkan */
+
+@media (hover: hover) {
+
+  #deck > .slide[data-label="Platform digital"] .check li:hover {
+
+    background: rgba(255, 255, 255, 0.11);
+
+    transform: translateX(8px);
+
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+
+  }
+
+
+
+  #deck > .slide[data-label="Platform digital"] .check li:hover::after {
+
+    opacity: 1;
+
+    border-color: #FFD65A;
+
+  }
+
+}
+
+
+
+/* Menghormati pengaturan animasi minimal */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #deck > .slide[data-label="Platform digital"] .check li {
+
+    transition: none;
+
+  }
+
+}
+
+/* GALERI LAPORAN BEEHIVE — SLIDE BARU */
+#deck > .slide.report-gallery{background:radial-gradient(circle at 92% 12%,rgba(255,184,0,.25),transparent 35%),linear-gradient(135deg,#eaf0ff,#fff 58%,#fff3d4);}
+.report-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1000px;width:100%;}
+.report-card{font:inherit;display:flex;align-items:center;gap:24px;text-align:left;cursor:pointer;background:#fff;border:1px solid #dbe3f5;border-radius:24px;padding:25px;box-shadow:0 12px 34px rgba(0,62,211,.08);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;color:#1c2740;min-height:195px;}
+.report-card:hover,.report-card:focus-visible{transform:translateY(-7px);box-shadow:0 22px 44px rgba(0,62,211,.15);border-color:#003ed3;outline-offset:4px;}
+.report-illustration{display:grid;place-items:center;flex:0 0 105px;height:112px;font-size:58px;border-radius:20px;font-weight:800;}
+.report-blue{background:#e4edff;color:#003ed3}.report-yellow{background:#fff1c7;color:#d99a00}
+.report-card-body{display:flex;flex-direction:column;gap:12px}.report-card-body strong{font:800 23px Outfit,sans-serif}.report-card-body small{font-size:14px;line-height:1.5;color:#65718b}.report-link{font-size:13px;font-weight:800;color:#003ed3}
+.report-modal[hidden]{display:none!important}.report-modal{position:fixed;inset:0;background:rgba(9,20,54,.75);z-index:9999;display:grid;place-items:center;padding:20px;backdrop-filter:blur(5px)}
+.report-modal-panel{background:#fff;border-radius:20px;overflow:hidden;width:min(1150px,100%);height:min(90dvh,900px);display:flex;flex-direction:column;box-shadow:0 35px 90px #0006}
+.report-modal-header{padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #e7ebf4}
+.report-modal-header h2{font:800 22px Outfit,sans-serif;margin:4px 0 0;color:#172442}.report-modal-eyebrow{font-size:10px;font-weight:800;letter-spacing:.12em;color:#00884c}
+.report-modal-actions{display:flex;align-items:center;gap:12px}.report-modal-actions a{font-size:12px;font-weight:800;color:#003ed3;text-decoration:none}.report-modal-actions button{border:0;border-radius:10px;background:#003ed3;color:white;width:38px;height:38px;cursor:pointer;font-size:18px}
+#report-frame{border:0;width:100%;flex:1;min-height:0;background:#f2f5fa}body.report-open{overflow:hidden}
+@media(max-width:750px){.report-grid{grid-template-columns:1fr}.report-card{min-height:0;padding:18px;gap:16px}.report-illustration{flex-basis:72px;height:80px;font-size:42px}.report-card-body strong{font-size:19px}.report-modal{padding:7px}.report-modal-panel{height:95dvh}.report-modal-header{padding:12px}.report-modal-header h2{font-size:17px}.report-modal-actions a{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.report-card{transition:none}}
+
+/* FIX: stable header and semantic slide styling */
+.app > .top {height:68px;min-height:68px;max-height:68px;flex-shrink:0}
+.app > .top .brand {display:flex;align-items:center;justify-content:flex-start;width:155px;height:48px;flex:0 0 155px;overflow:hidden;padding:0;margin:0;background:#fff}
+.app > .top .brand img.brand-logo {display:block;width:150px;height:42px;max-width:100%;max-height:100%;object-fit:contain}
+#deck > .slide[data-label="Layanan"] {background:radial-gradient(circle at 90% 80%,rgba(0,62,211,.16),transparent 40%),linear-gradient(135deg,#FFE4A0,#FFF5D9 55%,#FFFFFF);color:#1c2740}
+#deck > .slide[data-label="Pendekatan"] {background:radial-gradient(circle at 90% 10%,rgba(255,184,0,.23),transparent 42%),linear-gradient(135deg,#002C9B,#003ED3 65%,#255FE6);color:#fff}
+#deck > .slide[data-label="Pendekatan"] h2,#deck > .slide[data-label="Pendekatan"] .lead{color:#fff}
+#deck > .slide[data-label="Pendekatan"] .green,#deck > .slide[data-label="Pendekatan"] .section-tag{color:#FFCE45}
+#deck > .slide[data-label="Tentang Beehive"] {background:radial-gradient(circle at 95% 15%,rgba(255,184,0,.24),transparent 38%),linear-gradient(120deg,#F2F6FF,#FFFFFF,#E1EAFF);color:#1c2740}
+#deck > .slide[data-label="Jenjang pendidikan"] {background:radial-gradient(circle at 10% 85%,rgba(255,184,0,.27),transparent 38%),linear-gradient(135deg,#DCE8FF,#F7FAFF 65%,#FFF2CE);color:#1c2740}
+#deck > .slide[data-label="Platform digital"] {background:radial-gradient(circle at 85% 15%,rgba(255,184,0,.24),transparent 40%),linear-gradient(135deg,#002C9B,#003ED3 65%,#245DE5);color:#fff}
+#deck > .slide[data-label="Platform digital"] h2,#deck > .slide[data-label="Platform digital"] .lead,#deck > .slide[data-label="Platform digital"] .check li{color:#fff}
+#deck > .slide[data-label="Platform digital"] .green,#deck > .slide[data-label="Platform digital"] .section-tag{color:#FFCE45}
+#deck > .slide[data-label="Laporan"] {background:radial-gradient(circle at 10% 90%,rgba(0,62,211,.15),transparent 40%),linear-gradient(135deg,#FFF0BE,#FFF9E9,#EDF3FF);color:#1c2740}
+#deck > .slide[data-label="Manfaat"] {background:radial-gradient(circle at 90% 85%,rgba(255,184,0,.28),transparent 38%),linear-gradient(135deg,#E1EBFF,#FFFFFF 60%,#FFF2CD);color:#1c2740}
+#deck > .slide[data-label="Kolaborasi"] {background:radial-gradient(circle at 90% 10%,rgba(255,184,0,.23),transparent 40%),linear-gradient(135deg,#002C9B,#003ED3 65%,#245DE5);color:#fff}
+#deck > .slide[data-label="Kolaborasi"] h2,#deck > .slide[data-label="Kolaborasi"] .lead{color:#fff}
+#deck > .slide[data-label="Kolaborasi"] .gold,#deck > .slide[data-label="Kolaborasi"] .section-tag{color:#FFCE45}
+#deck > .slide.report-gallery{background:radial-gradient(circle at 92% 12%,rgba(255,184,0,.25),transparent 35%),linear-gradient(135deg,#eaf0ff,#fff 58%,#fff3d4);color:#1c2740}
+@media(max-width:650px){.app > .top{height:60px;min-height:60px;max-height:60px}.app > .top .brand{width:130px;flex-basis:130px}.app > .top .brand img.brand-logo{width:125px;height:38px}}
+
+/* PERBAIKAN PENUTUP: jangan tertimpa aturan background berdasarkan urutan */
+#deck > .slide.ending {background:linear-gradient(125deg,#192365,#003ED3 65%,#255FE6)!important;color:#fff;}
+#deck > .slide.ending h2 {color:#fff;}
+#deck > .slide.ending h2 em {color:#FFB800;}
+#deck > .slide.ending p {color:#e4eaff;}
+
+/* REVISI WARNA: Slide 9 biru, Slide 11 terang; Slide 12 tetap biru */
+#deck > .slide.report-gallery {
+  background: radial-gradient(circle at 92% 12%, rgba(255,184,0,.22), transparent 35%), linear-gradient(135deg,#002C9B,#003ED3 65%,#245DE5);
+  color:#fff;
+}
+#deck > .slide.report-gallery h2,
+#deck > .slide.report-gallery .lead { color:#fff; }
+#deck > .slide.report-gallery .section-tag,
+#deck > .slide.report-gallery .gold { color:#FFCE45; }
+#deck > .slide.report-gallery .note { color:#68634f; }
+#deck > .slide.report-gallery .report-card { color:#1c2740; }
+#deck > .slide.report-gallery .report-card-body small { color:#65718b; }
+#deck > .slide.report-gallery::before { color:rgba(255,255,255,.14); }
+#deck > .slide.report-gallery::after { color:rgba(255,184,0,.22); }
+#deck > .slide[data-label="Kolaborasi"] {
+  background: radial-gradient(circle at 90% 15%,rgba(255,184,0,.23),transparent 38%),linear-gradient(135deg,#EAF0FF,#FFFFFF 58%,#FFF1C9);
+  color:#1c2740;
+}
+#deck > .slide[data-label="Kolaborasi"] h2 { color:#1c2740; }
+#deck > .slide[data-label="Kolaborasi"] .lead { color:#566079; }
+#deck > .slide[data-label="Kolaborasi"] .gold { color:#d99a15; }
+#deck > .slide[data-label="Kolaborasi"] .section-tag { color:#078348; }
+#deck > .slide[data-label="Kolaborasi"]::before { color:rgba(0,62,211,.12); }
+#deck > .slide[data-label="Kolaborasi"]::after { color:rgba(255,184,0,.16); }
+
+
+/* SLIDE 12 — UJI COBA GURU (khusus; tidak memengaruhi slide lain) */
+#deck > .slide.teacher-trial {
+  background: radial-gradient(circle at 96% 8%,rgba(255,184,0,.26),transparent 40%),
+              linear-gradient(125deg,#E9F0FF 0%,#FFFFFF 56%,#FFF3CF 100%);
+  color:#1c2740;
+  padding:clamp(24px,4vw,60px) clamp(28px,5vw,90px);
+}
+#deck > .slide.teacher-trial h2 {color:#1c2740;font-size:clamp(38px,4.1vw,62px);line-height:1.08;margin:12px 0 22px;}
+#deck > .slide.teacher-trial .lead {color:#53617d;font-size:clamp(16px,1.4vw,20px);max-width:670px;margin-bottom:28px;}
+#deck > .slide.teacher-trial .section-tag {color:#008c54;margin-bottom:18px;}
+#deck > .slide.teacher-trial .trial-highlight {color:#003ED3;}
+#deck > .slide.teacher-trial .trial-layout {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:clamp(28px,5vw,76px);align-items:center;width:100%;max-width:1300px;margin:auto;}
+#deck > .slide.teacher-trial .trial-eyebrow {font-size:11px;font-weight:800;letter-spacing:.16em;color:#7b87a5;}
+#deck > .slide.teacher-trial .trial-instructions {display:flex;align-items:center;gap:14px;margin:12px 0;color:#475675;font-weight:600;font-size:15px;}
+#deck > .slide.teacher-trial .trial-step-number {width:36px;height:36px;display:grid;place-items:center;flex:none;border-radius:12px;background:#e5edff;color:#003ED3;font-weight:900;}
+#deck > .slide.teacher-trial .trial-wish {font:800 clamp(22px,2.4vw,32px) Outfit,sans-serif;color:#d99a00;margin:30px 0 0;}
+#deck > .slide.teacher-trial .trial-qr-panel {background:#fff;border:1px solid #d9e4ff;border-radius:30px;box-shadow:0 22px 65px rgba(0,62,211,.13);padding:clamp(20px,2.6vw,38px);text-align:center;max-width:460px;width:100%;justify-self:center;}
+#deck > .slide.teacher-trial .trial-qr-heading {font-size:12px;letter-spacing:.12em;font-weight:900;color:#003ED3;margin-bottom:12px;}
+#deck > .slide.teacher-trial .trial-qr-dot {display:inline-block;width:9px;height:9px;border-radius:50%;background:#FFB800;margin-right:7px;}
+#deck > .slide.teacher-trial .trial-qr-image {display:block;width:100%;max-width:335px;height:auto;margin:0 auto;object-fit:contain;}
+#deck > .slide.teacher-trial .trial-qr-panel p {font-size:13px;line-height:1.5;color:#65728d;margin:10px 0 0;}
+@media(max-width:850px){#deck > .slide.teacher-trial .trial-layout{grid-template-columns:1fr;gap:24px;}#deck > .slide.teacher-trial .trial-qr-panel{max-width:340px;}#deck > .slide.teacher-trial .trial-qr-image{max-width:230px;}#deck > .slide.teacher-trial h2{font-size:38px;}#deck > .slide.teacher-trial .trial-wish{margin-top:18px;}}
+@media(prefers-reduced-motion:reduce){#deck > .slide.teacher-trial *{animation:none!important;}}
+
+/* ==========================================
+   HALAMAN 8 - COLORFUL CARDS BEEHIVE
+   ========================================== */
+
+#deck > .slide.slide-laporan-colorful {
+  background:
+    radial-gradient(circle at 92% 14%,
+      rgba(255,184,0,.18), transparent 30%),
+    radial-gradient(circle at 4% 91%,
+      rgba(0,62,211,.11), transparent 32%),
+    linear-gradient(135deg,
+      #f2f6ff 0%, #fff 55%, #f4fff8 100%);
+  color: #1c2740;
+  isolation: isolate;
+}
+
+/* Dekorasi lingkaran */
+#deck > .slide.slide-laporan-colorful::before {
+  content: '';
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  border: 2px dashed rgba(0,62,211,.13);
+  border-radius: 50%;
+  right: -110px;
+  bottom: -145px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Judul dan label */
+#deck > .slide.slide-laporan-colorful .section-tag {
+  color: #008d52;
+}
+
+#deck > .slide.slide-laporan-colorful h2 {
+  max-width: 1100px;
+  margin-bottom: 30px;
+}
+
+#deck > .slide.slide-laporan-colorful h2 .gold {
+  color: #d49b00;
+}
+
+/* Susunan kartu */
+#deck > .slide.slide-laporan-colorful .laporan-cards {
+  gap: 18px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Desain dasar semua kartu */
+#deck > .slide.slide-laporan-colorful .laporan-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 236px;
+  padding: 26px 22px 25px;
+  border: 1px solid rgba(0,62,211,.12);
+  border-radius: 23px;
+  background: linear-gradient(160deg,#fff,#f0f5ff);
+  box-shadow: 0 14px 32px rgba(0,62,211,.09);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+/* Garis warna di bagian atas kartu */
+#deck > .slide.slide-laporan-colorful .laporan-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 7px;
+  background: #003ED3;
+}
+
+/* Ornamen lingkaran pada kartu */
+#deck > .slide.slide-laporan-colorful .laporan-card::after {
+  content: '';
+  position: absolute;
+  right: -30px;
+  top: -32px;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: rgba(0,62,211,.06);
+  pointer-events: none;
+}
+
+/* Kartu 2 - Kuning */
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(2) {
+  background: linear-gradient(160deg,#fff,#fff8e5);
+  border-color: rgba(255,184,0,.25);
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(2)::before {
+  background: #FFB800;
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(2)::after {
+  background: rgba(255,184,0,.12);
+}
+
+/* Kartu 3 - Hijau */
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(3) {
+  background: linear-gradient(160deg,#fff,#eaf9f0);
+  border-color: rgba(1,165,77,.2);
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(3)::before {
+  background: #01A54D;
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(3)::after {
+  background: rgba(1,165,77,.09);
+}
+
+/* Kartu 4 - Ungu kebiruan */
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(4) {
+  background: linear-gradient(160deg,#fff,#eef1ff);
+  border-color: rgba(44,54,139,.18);
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(4)::before {
+  background: #6574DC;
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(4)::after {
+  background: rgba(101,116,220,.09);
+}
+
+/* Ikon kartu */
+#deck > .slide.slide-laporan-colorful .laporan-card .ico {
+  width: 64px;
+  height: 64px;
+  border-radius: 19px;
+  background: #003ED3;
+  color: white;
+  font-size: 33px;
+  box-shadow: 0 8px 20px rgba(0,62,211,.2);
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(2) .ico {
+  background: #FFB800;
+  color: #27305a;
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(3) .ico {
+  background: #01A54D;
+  color: white;
+}
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card:nth-child(4) .ico {
+  background: #6574DC;
+  color: white;
+}
+
+/* Tulisan kartu */
+#deck > .slide.slide-laporan-colorful .laporan-card h3 {
+  font-size: clamp(18px,1.7vw,23px);
+  color: #172442;
+  margin: 21px 0 9px;
+}
+
+#deck > .slide.slide-laporan-colorful .laporan-card p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #596780;
+}
+
+/* Catatan kerahasiaan */
+#deck > .slide.slide-laporan-colorful .laporan-note {
+  position: relative;
+  z-index: 1;
+  max-width: none;
+  margin-top: 24px;
+  padding: 17px 21px;
+  background: rgba(255,255,255,.88);
+  border: 1px solid #e4e9f3;
+  border-left: 5px solid #FFB800;
+  border-radius: 13px;
+  box-shadow: 0 8px 24px rgba(0,62,211,.05);
+  color: #536078;
+}
+
+/* Efek hover */
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,62,211,.13);
+  }
+}
+
+/* Responsive */
+@media (max-width:1000px) {
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card {
+    min-height: 205px;
+  }
+}
+
+@media (max-width:650px) {
+  #deck > .slide.slide-laporan-colorful h2 {
+    margin-bottom: 23px;
+  }
+
+  #deck > .slide.slide-laporan-colorful
+  .laporan-cards {
+    gap: 12px;
+  }
+
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card {
+    min-height: 0;
+    padding: 18px 20px;
+  }
+
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card .ico {
+    width: 48px;
+    height: 48px;
+    font-size: 26px;
+    border-radius: 14px;
+  }
+
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card h3 {
+    margin: 12px 0 5px;
+  }
+}
+
+/* ====================================
+   HALAMAN 8 - ANIMASI COLORFUL CARDS
+   ==================================== */
+
+#deck > .slide.slide-laporan-colorful
+.laporan-card {
+  position: relative;
+  cursor: default;
+  transform: translateY(0) scale(1);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+  will-change: transform;
+}
+
+/* Kartu terangkat saat kursor diarahkan */
+@media (hover: hover) {
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card:hover {
+    transform: translateY(-12px) scale(1.025);
+    box-shadow: 0 25px 45px rgba(0, 62, 211, 0.20);
+    border-color: rgba(0, 62, 211, 0.35);
+    z-index: 5;
+  }
+
+  /* Ikon ikut membesar */
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card .ico {
+    transition: transform 0.35s ease;
+  }
+
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card:hover .ico {
+    transform: rotate(-7deg) scale(1.12);
+  }
+}
+
+/* Menghormati pengaturan pengurangan animasi */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card,
+  #deck > .slide.slide-laporan-colorful
+  .laporan-card .ico {
+    transition: none;
+  }
+}
+
+/* ==========================================
+   HALAMAN 9 - INTERACTIVE REPORT CARDS
+   ========================================== */
+
+/* Tampilan dasar kedua kartu */
+#deck > .slide.report-gallery .report-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 28px;
+  border: 2px solid rgba(255,255,255,.65);
+  box-shadow: 0 14px 35px rgba(0,20,100,.16);
+  cursor: pointer;
+  transform: translateY(0) scale(1);
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+}
+
+/* Garis warna pada bagian atas */
+#deck > .slide.report-gallery .report-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 7px;
+  background: #003ED3;
+  z-index: 2;
+}
+
+/* Kartu kedua berwarna kuning */
+#deck > .slide.report-gallery
+.report-card:nth-child(2)::before {
+  background: #FFB800;
+}
+
+/* Efek kilauan */
+#deck > .slide.report-gallery .report-card::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -90%;
+  width: 45%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,.75),
+    transparent
+  );
+  transform: rotate(25deg);
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Ikon laporan */
+#deck > .slide.report-gallery .report-illustration {
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease;
+}
+
+/* Teks link */
+#deck > .slide.report-gallery .report-link {
+  display: inline-block;
+  transition:
+    transform .3s ease,
+    color .3s ease;
+}
+
+/* Animasi hover */
+@media (hover: hover) {
+  #deck > .slide.report-gallery .report-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 25px 55px rgba(0,20,100,.3);
+    border-color: rgba(255,184,0,.8);
+    z-index: 5;
+  }
+
+  /* Kilauan bergerak */
+  #deck > .slide.report-gallery
+  .report-card:hover::after {
+    animation: reportShine .85s ease forwards;
+  }
+
+  /* Ikon membesar */
+  #deck > .slide.report-gallery
+  .report-card:hover .report-illustration {
+    transform: rotate(-5deg) scale(1.1);
+    box-shadow: 0 12px 25px rgba(0,62,211,.12);
+  }
+
+  /* Teks bergeser ke kanan */
+  #deck > .slide.report-gallery
+  .report-card:hover .report-link {
+    transform: translateX(7px);
+  }
+}
+
+/* Animasi kilauan */
+@keyframes reportShine {
+  from {
+    left: -90%;
+  }
+  to {
+    left: 140%;
+  }
+}
+
+/* Efek fokus untuk navigasi keyboard */
+#deck > .slide.report-gallery
+.report-card:focus-visible {
+  outline: 3px solid #FFB800;
+  outline-offset: 5px;
+}
+
+/* Menghormati pengaturan pengurangan animasi */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide.report-gallery .report-card,
+  #deck > .slide.report-gallery .report-illustration,
+  #deck > .slide.report-gallery .report-link {
+    transition: none;
+  }
+
+  #deck > .slide.report-gallery
+  .report-card:hover::after {
+    animation: none;
+  }
+}
+
+/* ==========================================
+   HALAMAN 9 - BEEHIVE DIGITAL BACKGROUND
+   ========================================== */
+
+#deck > .slide.report-gallery {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 88% 12%,
+      rgba(255,184,0,.19) 0%,
+      transparent 34%
+    ),
+    radial-gradient(
+      ellipse at 8% 92%,
+      rgba(0,190,140,.18) 0%,
+      transparent 34%
+    ),
+    linear-gradient(
+      125deg,
+      #002B91 0%,
+      #003ED3 55%,
+      #315FD5 100%
+    );
+}
+
+/* Sarang lebah besar di kanan atas */
+#deck > .slide.report-gallery::before {
+  content: "";
+  position: absolute;
+  right: -65px;
+  top: -95px;
+  width: 420px;
+  height: 420px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 12 L176 56 L176 144 L100 188 L24 144 L24 56 Z' fill='none' stroke='%23FFFFFF' stroke-width='3'/%3E%3C/svg%3E");
+
+  background-size: 145px 145px;
+  background-repeat: repeat;
+  opacity: .12;
+  transform: rotate(-12deg);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Lingkaran dekoratif di kiri bawah */
+#deck > .slide.report-gallery::after {
+  content: "";
+  position: absolute;
+  left: -170px;
+  bottom: -230px;
+  width: 470px;
+  height: 470px;
+
+  border: 3px dashed rgba(255,184,0,.24);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 55px rgba(255,255,255,.025),
+    0 0 0 115px rgba(255,255,255,.018);
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Konten tetap berada di atas dekorasi */
+#deck > .slide.report-gallery
+.section-tag,
+#deck > .slide.report-gallery h2,
+#deck > .slide.report-gallery .lead,
+#deck > .slide.report-gallery .report-grid,
+#deck > .slide.report-gallery .note {
+  position: relative;
+  z-index: 1;
+}
+
+/* Dekorasi tidak mengganggu kartu */
+#deck > .slide.report-gallery .report-grid {
+  isolation: isolate;
+}
+
+/* Efek cahaya lembut saat halaman dibuka */
+@media (prefers-reduced-motion: no-preference) {
+  #deck > .slide.report-gallery.active {
+    animation: galleryBackgroundIn .7s ease-out both;
+  }
+}
+
+@keyframes galleryBackgroundIn {
+  from {
+    filter: brightness(.88);
+  }
+  to {
+    filter: brightness(1);
+  }
+}
+
+/* =====================================
+   HALAMAN 10 - FRESH BEEHIVE IMPACT
+   ===================================== */
+
+#deck > .slide.slide-manfaat {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #172442;
+
+  background:
+    radial-gradient(circle at 90% 85%,
+      rgba(255,184,0,.30), transparent 42%),
+    radial-gradient(circle at 8% 12%,
+      rgba(0,62,211,.09), transparent 40%),
+    linear-gradient(125deg,
+      #F7FAFF 0%, #FFFFFF 45%, #FFF3D4 100%);
+}
+
+/* Dekorasi sarang lebah */
+#deck > .slide.slide-manfaat::before {
+  content: "";
+  position: absolute;
+  right: -60px;
+  top: -90px;
+  width: 390px;
+  height: 390px;
+  opacity: .18;
+  pointer-events: none;
+  z-index: -1;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cpath d='M80 12 L139 46 L139 114 L80 148 L21 114 L21 46 Z' fill='none' stroke='%2300884C' stroke-width='4'/%3E%3C/svg%3E");
+  background-size: 145px 145px;
+}
+
+/* Dekorasi lingkaran */
+#deck > .slide.slide-manfaat::after {
+  content: "";
+  position: absolute;
+  bottom: -200px;
+  left: -160px;
+  width: 450px;
+  height: 450px;
+  border: 3px dashed rgba(255,184,0,.30);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Judul */
+#deck > .slide.slide-manfaat .section-tag {
+  color: #00884C;
+}
+
+#deck > .slide.slide-manfaat h2 {
+  color: #172442;
+}
+
+#deck > .slide.slide-manfaat h2 .green {
+  color: #00884C;
+}
+
+/* Susunan kartu */
+#deck > .slide.slide-manfaat .benefits {
+  position: relative;
+  z-index: 1;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+/* Desain kartu */
+#deck > .slide.slide-manfaat .benefits > div {
+  position: relative;
+  overflow: hidden;
+  min-height: 260px;
+  padding: 30px 24px;
+  border-radius: 25px;
+
+  background: #FFFFFF;
+  border: 1px solid #DCE6F5;
+  border-left: 7px solid #003ED3;
+
+  box-shadow: 0 16px 35px rgba(20,40,90,.13);
+
+  transform: translateY(0) scale(1);
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease;
+}
+
+/* Warna kartu kedua */
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(2) {
+  background: #E4F4E9;
+  border-left-color: #00884C;
+}
+
+/* Warna kartu ketiga */
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(3) {
+  background: #FFF0C8;
+  border-left-color: #D49200;
+}
+
+/* Warna kartu keempat */
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(4) {
+  background: #EDF0FF;
+  border-left-color: #6758C9;
+}
+
+/* Nomor kartu */
+#deck > .slide.slide-manfaat .benefits > div > span {
+  display: inline-block;
+  font-size: 32px;
+  font-weight: 800;
+  color: #003ED3;
+  transition: transform .35s ease;
+}
+
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(2) > span {
+  color: #00884C;
+}
+
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(3) > span {
+  color: #B77B00;
+}
+
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(4) > span {
+  color: #6758C9;
+}
+
+/* Judul dan deskripsi kartu */
+#deck > .slide.slide-manfaat .benefits h3 {
+  color: #172442;
+  margin: 16px 0 12px;
+}
+
+#deck > .slide.slide-manfaat .benefits p {
+  color: #53627C;
+  line-height: 1.65;
+}
+
+/* Garis dekoratif bawah */
+#deck > .slide.slide-manfaat
+.benefits > div::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35%;
+  height: 6px;
+  background: #003ED3;
+  transition: width .4s ease;
+}
+
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(2)::after {
+  background: #00884C;
+}
+
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(3)::after {
+  background: #FFB800;
+}
+
+#deck > .slide.slide-manfaat
+.benefits > div:nth-child(4)::after {
+  background: #6758C9;
+}
+
+/* Efek hover */
+@media (hover: hover) {
+  #deck > .slide.slide-manfaat
+  .benefits > div:hover {
+    transform: translateY(-12px) scale(1.025);
+    box-shadow: 0 26px 48px rgba(20,40,90,.22);
+    z-index: 3;
+  }
+
+  #deck > .slide.slide-manfaat
+  .benefits > div:hover > span {
+    transform: scale(1.12);
+  }
+
+  #deck > .slide.slide-manfaat
+  .benefits > div:hover::after {
+    width: 100%;
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  #deck > .slide.slide-manfaat
+  .benefits > div {
+    min-height: 220px;
+    padding: 24px 20px;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide.slide-manfaat
+  .benefits > div,
+  #deck > .slide.slide-manfaat
+  .benefits > div > span,
+  #deck > .slide.slide-manfaat
+  .benefits > div::after {
+    transition: none;
+  }
+}
+
+/* ==========================================
+   HALAMAN 11 - BEEHIVE CONNECTED
+   ========================================== */
+
+#deck > .slide.slide-kolaborasi {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #172442;
+
+  background:
+    radial-gradient(
+      ellipse at 92% 20%,
+      rgba(255,184,0,.30),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 8% 88%,
+      rgba(0,160,95,.12),
+      transparent 35%
+    ),
+    linear-gradient(
+      120deg,
+      #F6FAFF 0%,
+      #FFFFFF 42%,
+      #FFF4D7 100%
+    );
+}
+
+/* Ornamen sarang lebah di kanan */
+#deck > .slide.slide-kolaborasi::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -70px;
+  width: 400px;
+  height: 400px;
+  opacity: .18;
+  pointer-events: none;
+  z-index: -1;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cpath d='M80 12 L139 46 L139 114 L80 148 L21 114 L21 46 Z' fill='none' stroke='%23D99900' stroke-width='4'/%3E%3C/svg%3E");
+  background-size: 145px 145px;
+}
+
+/* Lingkaran koneksi dekoratif */
+#deck > .slide.slide-kolaborasi::after {
+  content: "";
+  position: absolute;
+  bottom: -220px;
+  left: -150px;
+  width: 470px;
+  height: 470px;
+  border: 3px dashed rgba(0,160,95,.25);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Label dan judul */
+#deck > .slide.slide-kolaborasi .section-tag {
+  color: #00884C;
+}
+
+#deck > .slide.slide-kolaborasi h2 {
+  color: #172442;
+}
+
+#deck > .slide.slide-kolaborasi h2 .gold {
+  color: #D99900;
+}
+
+#deck > .slide.slide-kolaborasi .lead {
+  color: #53627C;
+}
+
+/* Susunan tiga kartu */
+#deck > .slide.slide-kolaborasi .feature-grid {
+  position: relative;
+  z-index: 1;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Tampilan dasar kartu */
+#deck > .slide.slide-kolaborasi .feature {
+  position: relative;
+  overflow: hidden;
+  min-height: 250px;
+  padding: 28px 25px;
+  border-radius: 26px;
+  background: #FFFFFF;
+  border: 1px solid #E0E7F2;
+  box-shadow: 0 15px 35px rgba(20,40,90,.12);
+
+  transform: translateY(0) scale(1);
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+}
+
+/* Garis warna atas */
+#deck > .slide.slide-kolaborasi .feature::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 7px;
+  background: #008C58;
+}
+
+#deck > .slide.slide-kolaborasi
+.feature:nth-child(2)::before {
+  background: #FFB800;
+}
+
+#deck > .slide.slide-kolaborasi
+.feature:nth-child(3)::before {
+  background: #424DC5;
+}
+
+/* Ikon */
+#deck > .slide.slide-kolaborasi .feature .ico {
+  width: 68px;
+  height: 68px;
+  border-radius: 20px;
+  background: #E5F5EC;
+  color: #008C58;
+  font-size: 34px;
+  transition:
+    transform .35s ease,
+    background .35s ease;
+}
+
+#deck > .slide.slide-kolaborasi
+.feature:nth-child(2) .ico {
+  background: #FFF1CC;
+  color: #C18A00;
+}
+
+#deck > .slide.slide-kolaborasi
+.feature:nth-child(3) .ico {
+  background: #ECEEFF;
+  color: #424DC5;
+}
+
+/* Tulisan kartu */
+#deck > .slide.slide-kolaborasi .feature h3 {
+  color: #172442;
+  margin: 20px 0 10px;
+}
+
+#deck > .slide.slide-kolaborasi .feature p {
+  color: #596780;
+  line-height: 1.65;
+}
+
+/* Catatan bawah */
+#deck > .slide.slide-kolaborasi .note {
+  position: relative;
+  z-index: 1;
+  margin-top: 28px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.88);
+  border: 1px solid #E7EAF2;
+  border-left: 5px solid #FFB800;
+  box-shadow: 0 10px 25px rgba(20,40,90,.07);
+  color: #53627C;
+}
+
+/* Efek interaktif */
+@media (hover: hover) {
+  #deck > .slide.slide-kolaborasi .feature:hover {
+    transform: translateY(-12px) scale(1.025);
+    box-shadow: 0 25px 48px rgba(20,40,90,.20);
+    border-color: #FFB800;
+    z-index: 3;
+  }
+
+  #deck > .slide.slide-kolaborasi
+  .feature:hover .ico {
+    transform: rotate(-8deg) scale(1.12);
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  #deck > .slide.slide-kolaborasi .feature {
+    min-height: 220px;
+    padding: 23px 20px;
+  }
+}
+
+/* Menghormati pengaturan pengurangan animasi */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide.slide-kolaborasi .feature,
+  #deck > .slide.slide-kolaborasi .feature .ico {
+    transition: none;
+  }
+}
+
+/* ==========================================
+   COVER - ANIMASI TATA SURYA BEEHIVE
+   ========================================== */
+
+/* Area orbit */
+#deck > .slide.cover .hero-graphic {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Pusat orbit tetap diam */
+#deck > .slide.cover .hero-core {
+  z-index: 5;
+}
+
+/* Ketiga label mengorbit pusat */
+#deck > .slide.cover .satellite {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  z-index: 6;
+
+  margin: 0;
+  white-space: nowrap;
+
+  /* Posisi awal di lingkaran */
+  --orbit-radius: 175px;
+  --orbit-start: 0deg;
+
+  transform:
+    translate(-50%, -50%)
+    rotate(var(--orbit-start))
+    translateY(calc(-1 * var(--orbit-radius)))
+    rotate(calc(-1 * var(--orbit-start)));
+
+  animation: beehiveOrbit 24s linear infinite;
+}
+
+/* Jarak awal ketiga label */
+#deck > .slide.cover .satellite.s1 {
+  --orbit-start: 0deg;
+}
+
+#deck > .slide.cover .satellite.s2 {
+  --orbit-start: 120deg;
+}
+
+#deck > .slide.cover .satellite.s3 {
+  --orbit-start: 240deg;
+}
+
+/* Animasi label tetap tegak */
+@keyframes beehiveOrbit {
+  from {
+    transform:
+      translate(-50%, -50%)
+      rotate(var(--orbit-start))
+      translateY(calc(-1 * var(--orbit-radius)))
+      rotate(calc(-1 * var(--orbit-start)));
+  }
+
+  to {
+    transform:
+      translate(-50%, -50%)
+      rotate(calc(var(--orbit-start) + 360deg))
+      translateY(calc(-1 * var(--orbit-radius)))
+      rotate(calc(-1 * (var(--orbit-start) + 360deg)));
+  }
+}
+
+/* Hentikan animasi saat slide tidak aktif */
+#deck > .slide.cover:not(.active) .satellite {
+  animation-play-state: paused;
+}
+
+/* Menghormati preferensi pengurangan gerakan */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide.cover .satellite {
+    animation: none;
+  }
+}
+
+/* ==========================================
+   COVER - DEKORASI HONEYCOMB KIRI
+   ========================================== */
+
+#deck > .slide.cover .cover-copy {
+  position: relative;
+  z-index: 2;
+}
+
+/* Honeycomb transparan di kiri bawah */
+#deck > .slide.cover .cover-copy::after {
+  content: "";
+  position: absolute;
+
+  left: 0;
+  bottom: -135px;
+
+  width: 390px;
+  height: 115px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 115'%3E%3Cg fill='none' stroke='%23FFB800' stroke-width='2'%3E%3Cpath opacity='.38' d='M12 30 L45 10 L78 30 L78 70 L45 90 L12 70 Z'/%3E%3Cpath opacity='.23' d='M82 30 L115 10 L148 30 L148 70 L115 90 L82 70 Z'/%3E%3Cpath opacity='.12' d='M152 30 L185 10 L218 30 L218 70 L185 90 L152 70 Z'/%3E%3C/g%3E%3Cpath d='M12 105 H365' stroke='%23FFB800' stroke-width='2' opacity='.35'/%3E%3Ccircle cx='12' cy='105' r='4' fill='%23FFB800'/%3E%3C/svg%3E");
+
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  pointer-events: none;
+  opacity: .85;
+}
+
+/* Sembunyikan dekorasi pada layar kecil */
+@media (max-width: 900px) {
+  #deck > .slide.cover .cover-copy::after {
+    display: none;
+  }
+
+  #deck > .slide.cover .satellite {
+    --orbit-radius: 120px;
+  }
+}
+
+/* ==========================================
+   SLIDE 13 - BEEHIVE GRAND FINALE
+   ========================================== */
+
+/* Background penutup */
+#deck > .slide.ending.slide-penutup {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 46%,
+      rgba(255,184,0,.19) 0%,
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 90% 10%,
+      rgba(90,180,255,.20),
+      transparent 42%
+    ),
+    linear-gradient(
+      130deg,
+      #14245D 0%,
+      #003ED3 58%,
+      #244DAB 100%
+    );
+}
+
+/* Honeycomb sudut kanan atas */
+#deck > .slide.ending.slide-penutup::before {
+  content: "";
+  position: absolute;
+  top: -105px;
+  right: -100px;
+  width: 500px;
+  height: 500px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cpath d='M80 12 L139 46 L139 114 L80 148 L21 114 L21 46 Z' fill='none' stroke='%23FFB800' stroke-width='3'/%3E%3C/svg%3E");
+
+  background-size: 145px 145px;
+  opacity: .17;
+  transform: rotate(-12deg);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Honeycomb sudut kiri bawah */
+#deck > .slide.ending.slide-penutup::after {
+  content: "";
+  position: absolute;
+  bottom: -165px;
+  left: -120px;
+  width: 400px;
+  height: 400px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cpath d='M80 12 L139 46 L139 114 L80 148 L21 114 L21 46 Z' fill='none' stroke='%23FFFFFF' stroke-width='3'/%3E%3C/svg%3E");
+
+  background-size: 145px 145px;
+  opacity: .12;
+  transform: rotate(12deg);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Konten tetap di depan */
+#deck > .slide.ending.slide-penutup .ending-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Judul */
+#deck > .slide.ending.slide-penutup h2 {
+  color: #FFFFFF;
+  text-shadow: 0 5px 24px rgba(0,15,65,.15);
+}
+
+#deck > .slide.ending.slide-penutup h2 em {
+  color: #FFBF28;
+  font-style: normal;
+  text-shadow: 0 4px 22px rgba(255,184,0,.15);
+}
+
+/* Teks deskripsi */
+#deck > .slide.ending.slide-penutup
+.ending-content > p {
+  color: #E8EEFF;
+}
+
+/* Logo lebih menonjol */
+#deck > .slide.ending.slide-penutup .ending-brand {
+  position: relative;
+  border-radius: 20px;
+  box-shadow:
+    0 15px 45px rgba(0,15,65,.30),
+    0 0 35px rgba(255,184,0,.15);
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease;
+}
+
+/* Efek hover logo */
+@media (hover: hover) {
+  #deck > .slide.ending.slide-penutup
+  .ending-brand:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow:
+      0 22px 50px rgba(0,15,65,.35),
+      0 0 45px rgba(255,184,0,.28);
+  }
+}
+
+/* Animasi khusus saat penutup dibuka */
+@media (prefers-reduced-motion: no-preference) {
+  #deck > .slide.ending.slide-penutup.active
+  .ending-content {
+    animation: finaleReveal .9s ease-out both;
+  }
+
+  #deck > .slide.ending.slide-penutup.active
+  .ending-brand {
+    animation: finaleFloat 4s ease-in-out 1s infinite;
+  }
+}
+
+@keyframes finaleReveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes finaleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+/* Animasi tidak dijalankan bila diminta dikurangi */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide.ending.slide-penutup .ending-brand {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* ==========================================
+   SLIDE 13 - GOLDEN SUN RAYS
+   ========================================== */
+
+/* Cahaya keemasan di kanan atas */
+#deck > .slide.ending.slide-penutup {
+  background:
+    radial-gradient(
+      ellipse at 96% 12%,
+      rgba(255, 205, 65, .42) 0%,
+      rgba(255, 184, 0, .16) 22%,
+      transparent 55%
+    ),
+    conic-gradient(
+      from 175deg at 105% 0%,
+      transparent 0deg,
+      rgba(255, 205, 65, .12) 15deg,
+      transparent 30deg,
+      rgba(255, 205, 65, .20) 48deg,
+      transparent 65deg,
+      rgba(255, 205, 65, .12) 82deg,
+      transparent 100deg,
+      rgba(255, 205, 65, .15) 118deg,
+      transparent 140deg,
+      transparent 360deg
+    ),
+    linear-gradient(
+      130deg,
+      #14245D 0%,
+      #003ED3 58%,
+      #244DAB 100%
+    );
+}
+
+/* Sarang lebah kanan lebih terlihat */
+#deck > .slide.ending.slide-penutup::before {
+  opacity: .32;
+  filter: drop-shadow(0 0 12px rgba(255,184,0,.28));
+}
+
+/* Animasi cahaya yang sangat lembut */
+@media (prefers-reduced-motion: no-preference) {
+  #deck > .slide.ending.slide-penutup.active {
+    animation: goldenRaysPulse 7s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes goldenRaysPulse {
+  from {
+    background-size: 100% 100%;
+    filter: brightness(1);
+  }
+
+  to {
+    background-size: 105% 105%;
+    filter: brightness(1.06);
+  }
+}
+
+/* Aksesibilitas */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide.ending.slide-penutup {
+    animation: none;
+  }
+}
+
+/* ==========================================
+   HALAMAN 7 - BEEHIVE DIGITAL NETWORK
+   ========================================== */
+
+/* Background digital */
+#deck > .slide:nth-child(7) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 78% 65%,
+      rgba(255,184,0,.17) 0%,
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 8% 85%,
+      rgba(0,220,180,.12) 0%,
+      transparent 35%
+    ),
+    linear-gradient(
+      120deg,
+      #002B91 0%,
+      #003ED3 55%,
+      #2858D4 100%
+    );
+}
+
+/* Jaringan titik digital */
+#deck > .slide:nth-child(7)::before {
+  content: "";
+  position: absolute;
+  left: -35px;
+  bottom: -45px;
+  width: 520px;
+  height: 390px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 390'%3E%3Cg fill='none' stroke='%239DDCFF' stroke-width='1.5' opacity='.55'%3E%3Cpath d='M25 90 L115 35 L205 95 L290 45 L390 115 L480 50'/%3E%3Cpath d='M25 90 L80 205 L205 95 L250 225 L390 115 L465 245'/%3E%3Cpath d='M80 205 L165 320 L250 225 L355 330 L465 245'/%3E%3Cpath d='M115 35 L250 225 M205 95 L390 115 M165 320 L355 330'/%3E%3C/g%3E%3Cg fill='%23FFB800'%3E%3Ccircle cx='25' cy='90' r='5'/%3E%3Ccircle cx='205' cy='95' r='5'/%3E%3Ccircle cx='390' cy='115' r='5'/%3E%3Ccircle cx='165' cy='320' r='5'/%3E%3C/g%3E%3Cg fill='%239DDCFF'%3E%3Ccircle cx='115' cy='35' r='4'/%3E%3Ccircle cx='290' cy='45' r='4'/%3E%3Ccircle cx='480' cy='50' r='4'/%3E%3Ccircle cx='80' cy='205' r='4'/%3E%3Ccircle cx='250' cy='225' r='4'/%3E%3Ccircle cx='465' cy='245' r='4'/%3E%3Ccircle cx='355' cy='330' r='4'/%3E%3C/g%3E%3C/svg%3E");
+
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  opacity: .25;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Cahaya lembut di belakang dashboard */
+#deck > .slide:nth-child(7)::after {
+  content: "";
+  position: absolute;
+  right: 2%;
+  top: 27%;
+  width: 46%;
+  height: 60%;
+
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    rgba(255,205,70,.22) 0%,
+    rgba(255,184,0,.08) 40%,
+    transparent 72%
+  );
+
+  filter: blur(25px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Konten di depan dekorasi */
+#deck > .slide:nth-child(7) > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Efek hover dashboard */
+@media (hover: hover) {
+  #deck > .slide:nth-child(7)
+  .dashboard {
+    transition:
+      transform .4s ease,
+      box-shadow .4s ease;
+  }
+
+  #deck > .slide:nth-child(7)
+  .dashboard:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 30px 55px rgba(0,15,65,.30);
+  }
+}
+
+/* Animasi jaringan saat slide aktif */
+@media (prefers-reduced-motion: no-preference) {
+  #deck > .slide:nth-child(7).active::before {
+    animation: digitalNetworkGlow 5s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes digitalNetworkGlow {
+  from {
+    opacity: .18;
+  }
+
+  to {
+    opacity: .42;
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  #deck > .slide:nth-child(7)::before {
+    width: 350px;
+    height: 280px;
+    opacity: .18;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide:nth-child(7)::before,
+  #deck > .slide:nth-child(7) .dashboard {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* ==========================================
+   HALAMAN 12 - BEEHIVE SCAN EXPERIENCE
+   ========================================== */
+
+/* Background cerah dengan cahaya digital */
+#deck > .slide:nth-child(12) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 78% 45%,
+      rgba(255, 184, 0, .22) 0%,
+      transparent 43%
+    ),
+    radial-gradient(
+      ellipse at 10% 85%,
+      rgba(0, 62, 211, .10) 0%,
+      transparent 42%
+    ),
+    linear-gradient(
+      120deg,
+      #F1F6FF 0%,
+      #FFFFFF 48%,
+      #FFF2CC 100%
+    );
+}
+
+/* Lingkaran sinyal di belakang kartu QR */
+#deck > .slide:nth-child(12)::before {
+  content: "";
+  position: absolute;
+  right: 2%;
+  top: 9%;
+
+  width: 620px;
+  height: 620px;
+  border-radius: 50%;
+
+  background:
+    repeating-radial-gradient(
+      circle,
+      transparent 0px,
+      transparent 70px,
+      rgba(0, 62, 211, .12) 72px,
+      transparent 74px,
+      transparent 105px
+    );
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Partikel digital kecil */
+#deck > .slide:nth-child(12)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(
+      circle,
+      #FFB800 0 3px,
+      transparent 4px
+    ),
+    radial-gradient(
+      circle,
+      #003ED3 0 3px,
+      transparent 4px
+    ),
+    radial-gradient(
+      circle,
+      #00A660 0 3px,
+      transparent 4px
+    );
+
+  background-size:
+    230px 190px,
+    310px 260px,
+    370px 290px;
+
+  background-position:
+    25px 35px,
+    120px 90px,
+    65px 155px;
+
+  opacity: .18;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Semua konten tetap di atas dekorasi */
+#deck > .slide:nth-child(12) > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Efek visual kartu QR */
+#deck > .slide:nth-child(12) img {
+  position: relative;
+  z-index: 2;
+}
+
+/* Animasi lingkaran sinyal */
+@media (prefers-reduced-motion: no-preference) {
+  #deck > .slide:nth-child(12).active::before {
+    animation: beehiveScanPulse 6s ease-in-out infinite;
+  }
+
+  #deck > .slide:nth-child(12).active::after {
+    animation: beehiveParticles 8s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes beehiveScanPulse {
+  0%, 100% {
+    opacity: .45;
+    transform: scale(.97);
+  }
+
+  50% {
+    opacity: .9;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes beehiveParticles {
+  from {
+    opacity: .12;
+  }
+
+  to {
+    opacity: .28;
+  }
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 900px) {
+  #deck > .slide:nth-child(12)::before {
+    width: 380px;
+    height: 380px;
+    right: -80px;
+    top: 18%;
+  }
+}
+
+/* Aksesibilitas */
+@media (prefers-reduced-motion: reduce) {
+  #deck > .slide:nth-child(12)::before,
+  #deck > .slide:nth-child(12)::after {
+    animation: none;
+  }
+}
