@@ -1,0 +1,81 @@
+/* Beehive mobile mode — tambahan aman, tidak mengubah slide desktop */
+@media (max-width: 767px), (pointer: coarse) and (max-width: 1024px) {
+  html, body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+  .stage-wrap { bottom: 66px; }
+  .deck-stage { box-shadow: 0 12px 40px rgba(0,0,0,.25); }
+  .deck-nav {
+    opacity: 1 !important;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    padding: 7px 12px;
+    gap: 12px;
+    background: rgba(11,16,38,.94);
+    border: 1px solid rgba(255,255,255,.25);
+  }
+  .nav-btn { width: 42px; height: 42px; font-size: 23px; touch-action: manipulation; }
+  .nav-count { min-width: 64px; font-size: 12px; }
+  .progress { bottom: 0; height: 4px; }
+}
+@media (max-width: 767px) and (orientation: landscape) {
+  .stage-wrap { bottom: 54px; }
+  .deck-nav { padding: 3px 9px; bottom: 6px; }
+  .nav-btn { width: 34px; height: 34px; font-size: 19px; }
+}
+/* Pengaturan tinggi konten pada layar HP */
+@media (max-width: 767px) {
+  .stage-wrap {
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+/* Perbaikan konten slide yang terpotong di HP */
+@media (max-width: 767px) {
+  #deck {
+    overflow: visible;
+    min-height: 0;
+  }
+
+  .slide.active {
+    height: auto;
+    min-height: calc(100dvh - 127px);
+    overflow: visible;
+  }
+}
+/* Perbaikan slide terpotong pada HP dan tablet */
+@media (max-width: 1024px) {
+  html, body {
+    height: auto !important;
+    overflow-y: auto !important;
+  }
+
+  .app {
+    height: auto !important;
+    min-height: 100dvh;
+  }
+
+  #deck {
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  #deck > .slide.active {
+    height: auto !important;
+    min-height: calc(100dvh - 135px);
+    overflow: visible !important;
+    justify-content: flex-start;
+  }
+
+  .feature-grid,
+  .service-grid,
+  .levels,
+  .benefits,
+  .timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
