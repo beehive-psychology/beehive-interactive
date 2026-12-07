@@ -79,3 +79,30 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* Perbaikan jarak kartu untuk layar HP */
+@media (max-width: 767px) {
+  .levels {
+    grid-template-columns: 1fr !important;
+    gap: 20px;
+  }
+
+  .levels > div {
+    padding: 28px !important;
+    min-width: 0;
+  }
+
+  .levels h3,
+  .levels p {
+    overflow-wrap: break-word;
+  }
+}
+/* Memperjelas judul kartu pendekatan di HP dan tablet */
+@media (max-width: 1024px) {
+  .slide-pendekatan .journey .step h3 {
+    color: #18235e !important;
+    font-weight: 800 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-shadow: none !important;
+  }
+}
